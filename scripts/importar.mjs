@@ -1,6 +1,7 @@
 // Gera os dados e os arquivos de um cliente no Hub a partir do kit em DESIGN/clientes/<slug>.
 // Uso: npm run importar -- <slug>   (DESIGN_DIR muda a pasta da central, se precisar)
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
@@ -11,11 +12,24 @@ const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const slug = process.argv[2];
 if (!slug) throw new Error('Informe o slug: npm run importar -- winq');
 const design = process.env.DESIGN_DIR || path.resolve(raiz, '..', 'DESIGN');
-const dirCliente = path.join(design, 'clientes', slug);
+// Cliente migrado: a pasta é a do mapa de pastas do designer e o kit fica em regras-ia.
+function pastaCliente() {
+  const antiga = path.join(design, 'clientes', slug);
+  if (fs.existsSync(path.join(antiga, 'tokens.json'))) return { dir: antiga, kit: antiga };
+  const mapa = path.join(os.homedir(), '.delipe', 'mapa-pastas.json');
+  if (fs.existsSync(mapa)) {
+    const m = JSON.parse(fs.readFileSync(mapa, 'utf8'));
+    const dir = m.clientes?.[slug] && path.join(m.raiz_clientes, m.clientes[slug]);
+    const kitNovo = dir && path.join(dir, m.papeis?.regras_ia || 'regras-ia');
+    if (kitNovo && fs.existsSync(path.join(kitNovo, 'tokens.json'))) return { dir, kit: kitNovo };
+  }
+  return { dir: antiga, kit: antiga };
+}
+const { dir: dirCliente, kit: dirKit } = pastaCliente();
 const pub = path.join(raiz, 'public', 'clientes', slug);
 const url = `/clientes/${slug}`;
 
-const ler = (f) => fs.readFileSync(path.join(dirCliente, f), 'utf8').replace(/^﻿/, '').replace(/\r\n/g, '\n');
+const ler = (f) => fs.readFileSync(path.join(dirKit, f), 'utf8').replace(/^﻿/, '').replace(/\r\n/g, '\n');
 const tokens = JSON.parse(ler('tokens.json'));
 const kit = ler('brand-kit.md');
 const cur = JSON.parse(fs.readFileSync(path.join(raiz, 'curadoria', `${slug}.json`), 'utf8'));
@@ -33,7 +47,7 @@ const pill = (t) => `<span class="ml-1 rounded-full bg-amber-100 px-2 py-0.5 tex
 // Tira do texto o que só interessa à central: marcas de origem e caminhos internos.
 function limpar(md) {
   return trocar(md)
-    .replace(/[^.\n]*`[^`\n]*(clientes\/|tokens\.json|jobs\/|cliente\.md|MARCA\\)[^`\n]*`[^.\n]*\.?/g, '')
+    .replace(/[^.\n]*`[^`\n]*(clientes\/|tokens\.json|jobs\/|cliente\.md|MARCA\\|regras-ia\/|marca\/)[^`\n]*`[^.\n]*\.?/g, '')
     .replace(/,? (por definição|decisão) do usuário/g, '')
     .replace(/\s*\((regra do )?usuário, [\d/]+\)/g, '')
     .replace(/\s*\(definid[oa] pelo usuário[^)]*\)/g, '')

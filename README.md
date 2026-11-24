@@ -6,7 +6,7 @@ Guia de marca dos clientes para o time de design. Os designers abrem o cliente, 
 
 O guia é gerado do brand kit da central. Não escreva página por cliente: todos usam `src/pages/[cliente].astro`.
 
-1. O kit do cliente fica em `DESIGN/clientes/<slug>/`.
+1. O kit do cliente fica em `DESIGN/clientes/<slug>/` ou, se o cliente já foi migrado, na pasta dele em `DELIPE/Clientes` (kit em `regras-ia/`, achada pelo `~/.delipe/mapa-pastas.json`). Na curadoria, os caminhos partem da pasta do cliente.
 2. `curadoria/<slug>.json` escolhe logos, imagens, faça e evite, layouts e arquivos.
 3. Se o cliente tem fonte fora do Google, rode `python scripts/especime-fontes.py <slug>` nesta ordem, antes de importar. Ele usa a fonte da pasta manual ou da máquina, salva só imagens em `curadoria/<slug>/` e, sem a fonte, avisa e não substitui.
 4. `npm run importar -- <slug>` gera `src/data/clientes/<slug>.json` e `public/clientes/<slug>/`.

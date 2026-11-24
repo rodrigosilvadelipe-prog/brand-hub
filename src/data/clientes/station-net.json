@@ -1,0 +1,657 @@
+{
+  "slug": "station-net",
+  "nome": "Station Net",
+  "sigla": "STN",
+  "status": "aprovado",
+  "atualizado": "2026-11-24",
+  "fundo": "linear-gradient(180deg, #C20000 0%, #7C0B13 100%)",
+  "capa": {
+    "logo": "/clientes/station-net/logo/station-net-negativo-branco.svg",
+    "slogan": null
+  },
+  "faca": [
+    "Vermelho dominante, com o símbolo gigante recortado em tom sobre tom",
+    "Montserrat ExtraBold nos títulos, com uma virada em amarelo",
+    "Card preto arredondado com o número do plano, \"mega\" cortando os zeros, e o preço em texto único",
+    "Logo branco sobre vermelho, vinho ou foto escura; vermelho em fundo claro",
+    "Botão verde \"Assine hoje mesmo!\" sempre com o ícone do WhatsApp"
+  ],
+  "evite": [
+    "Título vermelho sobre foto escura ou fundo vermelho: usar branco e amarelo",
+    "\"mega\" vermelho sobre vermelho: nesse fundo ele é amarelo",
+    "Logo colorido em fundo claro ou sobre azul",
+    "Azul como cor de peça de varejo: ele é institucional e B2B",
+    "Superlativo e urgência sem prova, como \"a melhor da região\" e \"última chance\"",
+    "Pôster ou cena de série sem autorização registrada"
+  ],
+  "logos": [
+    {
+      "titulo": "Branco",
+      "quando": "Preferencial: sobre vermelho, vinho ou foto escura",
+      "fundo": "#C20000",
+      "src": "/clientes/station-net/logo/station-net-negativo-branco.svg"
+    },
+    {
+      "titulo": "Vermelho",
+      "quando": "Fundo branco ou claro",
+      "fundo": "#FFFFFF",
+      "src": "/clientes/station-net/logo/station-net-vermelho.svg"
+    },
+    {
+      "titulo": "Colorido",
+      "quando": "Só sobre preto ou fundo muito escuro",
+      "fundo": "#000000",
+      "src": "/clientes/station-net/logo/station-net-negativo-colorido.svg"
+    },
+    {
+      "titulo": "Símbolo branco",
+      "quando": "Avatar, app e grafismo sobre vermelho",
+      "fundo": "#7C0B13",
+      "src": "/clientes/station-net/logo/station-net-icone-branco.svg"
+    },
+    {
+      "titulo": "Símbolo vermelho",
+      "quando": "Símbolo sobre fundo claro",
+      "fundo": "#FFFFFF",
+      "src": "/clientes/station-net/logo/station-net-icone-vermelho.svg"
+    },
+    {
+      "titulo": "Símbolo colorido",
+      "quando": "Só sobre preto ou fundo muito escuro",
+      "fundo": "#000000",
+      "src": "/clientes/station-net/logo/station-net-icone-colorido.svg"
+    },
+    {
+      "titulo": "Preto",
+      "quando": "Uso restrito: gravação e impressão em uma cor",
+      "fundo": "#FFFFFF",
+      "src": "/clientes/station-net/logo/station-net-preto.svg"
+    },
+    {
+      "titulo": "Cinza",
+      "quando": "Uso restrito: marca d'água e escala de cinza",
+      "fundo": "#FFFFFF",
+      "src": "/clientes/station-net/logo/station-net-cinza.svg"
+    }
+  ],
+  "cores": [
+    {
+      "nome": "Vermelho Station",
+      "hex": "#C20000",
+      "rgb": "194 0 0",
+      "papel": "oficial: fundos e logo",
+      "proporcao": "60% com a família",
+      "pct": 60,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Vermelho vivo",
+      "hex": "#F61622",
+      "rgb": "246 22 34",
+      "papel": "luz dos fundos e destaque grande, nunca texto pequeno",
+      "proporcao": "dentro dos 60%",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Vermelho rubi",
+      "hex": "#D6222E",
+      "rgb": "214 34 46",
+      "papel": "topo de degradê",
+      "proporcao": "dentro dos 60%",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Vermelho fechado",
+      "hex": "#AC1D1D",
+      "rgb": "172 29 29",
+      "papel": "meio tom dos degradês",
+      "proporcao": "dentro dos 60%",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Vinho",
+      "hex": "#7C0B13",
+      "rgb": "124 11 19",
+      "papel": "base escura dos degradês e queda de foto",
+      "proporcao": "dentro dos 60%",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Noite",
+      "hex": "#210201",
+      "rgb": "33 2 1",
+      "papel": "sombra dos fundos e texto sobre amarelo",
+      "proporcao": "20% com o preto",
+      "pct": 20,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Preto",
+      "hex": "#000000",
+      "rgb": "0 0 0",
+      "papel": "card de oferta e pílula de Wi-Fi",
+      "proporcao": "dentro dos 20%",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Branco",
+      "hex": "#FFFFFF",
+      "rgb": "255 255 255",
+      "papel": "títulos, números e logo",
+      "proporcao": "15%",
+      "pct": 15,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Amarelo destaque",
+      "hex": "#FFD800",
+      "rgb": "255 216 0",
+      "papel": "pílulas, balão e uma palavra do título",
+      "proporcao": "5% no máximo",
+      "pct": 5,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Amarelo luz",
+      "hex": "#FFF000",
+      "rgb": "255 240 0",
+      "papel": "trecho de título em vermelho ou foto escura",
+      "proporcao": "dentro dos 5%",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Azul Station",
+      "hex": "#307BB4",
+      "rgb": "48 123 180",
+      "papel": "institucional e B2B, fora do varejo",
+      "proporcao": "só institucional",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Azul profundo",
+      "hex": "#0F5994",
+      "rgb": "15 89 148",
+      "papel": "texto institucional sobre branco",
+      "proporcao": "só institucional",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Azul claro",
+      "hex": "#66A2E5",
+      "rgb": "102 162 229",
+      "papel": "detalhe institucional",
+      "proporcao": "só institucional",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Azul elétrico",
+      "hex": "#2686FF",
+      "rgb": "38 134 255",
+      "papel": "detalhe institucional",
+      "proporcao": "só institucional",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Verde WhatsApp",
+      "hex": "#00C000",
+      "rgb": "0 192 0",
+      "papel": "só o botão de WhatsApp",
+      "proporcao": "botão",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Cinza texto",
+      "hex": "#777777",
+      "rgb": "119 119 119",
+      "papel": "logo restrito; texto só grande",
+      "proporcao": "apoio",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Gelo",
+      "hex": "#F4F4F4",
+      "rgb": "244 244 244",
+      "papel": "fundo claro de documento",
+      "proporcao": "apoio",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    }
+  ],
+  "gradientes": [
+    {
+      "nome": "fundo-vermelho",
+      "css": "linear-gradient(180deg, #C20000 0%, #7C0B13 100%)",
+      "direcao": "de cima para baixo, do oficial para o vinho (manual p.12)"
+    },
+    {
+      "nome": "fundo-fechado",
+      "css": "linear-gradient(180deg, #C20000 0%, #AC1D1D 100%)",
+      "direcao": "de cima para baixo, do oficial para o fechado (manual p.12)"
+    },
+    {
+      "nome": "fundo-rubi",
+      "css": "linear-gradient(180deg, #D6222E 0%, #C20000 100%)",
+      "direcao": "de cima para baixo, do rubi para o oficial (manual p.12)"
+    },
+    {
+      "nome": "fundo-noite",
+      "css": "linear-gradient(135deg, #7C0B13 0%, #210201 100%)",
+      "direcao": "diagonal das peças de oferta"
+    },
+    {
+      "nome": "luz-viva",
+      "css": "radial-gradient(circle at center, #F61622 0%, #C20000 100%)",
+      "direcao": "centro vivo para o oficial (peças de feed)"
+    }
+  ],
+  "contraste": {
+    "ok": [
+      {
+        "texto": "branco sobre vermelho-station",
+        "razao": "6,4",
+        "fg": "#FFFFFF",
+        "bg": "#C20000"
+      },
+      {
+        "texto": "branco sobre vinho",
+        "razao": "11,0",
+        "fg": "#FFFFFF",
+        "bg": "#7C0B13"
+      },
+      {
+        "texto": "branco sobre noite",
+        "razao": "19,6",
+        "fg": "#FFFFFF",
+        "bg": "#210201"
+      },
+      {
+        "texto": "amarelo-luz sobre vermelho-station",
+        "razao": "5,4",
+        "fg": "#FFF000",
+        "bg": "#C20000"
+      },
+      {
+        "texto": "amarelo-destaque sobre vermelho-station",
+        "razao": "4,6",
+        "fg": "#FFD800",
+        "bg": "#C20000"
+      },
+      {
+        "texto": "noite sobre amarelo-destaque",
+        "razao": "14,0",
+        "fg": "#210201",
+        "bg": "#FFD800"
+      },
+      {
+        "texto": "vermelho-station sobre branco",
+        "razao": "6,4",
+        "fg": "#C20000",
+        "bg": "#FFFFFF"
+      },
+      {
+        "texto": "azul-profundo sobre branco",
+        "razao": "7,3",
+        "fg": "#0F5994",
+        "bg": "#FFFFFF"
+      },
+      {
+        "texto": "vermelho-vivo sobre preto, só em tamanho grande",
+        "razao": "5,1",
+        "fg": "#F61622",
+        "bg": "#000000"
+      },
+      {
+        "texto": "branco sobre azul-station",
+        "razao": "4,6",
+        "fg": "#FFFFFF",
+        "bg": "#307BB4"
+      }
+    ],
+    "nao": [
+      {
+        "texto": "vermelho-vivo sobre vinho",
+        "razao": "2,6",
+        "fg": "#F61622",
+        "bg": "#7C0B13"
+      },
+      {
+        "texto": "vermelho sobre foto escura em título",
+        "razao": null
+      },
+      {
+        "texto": "branco pequeno sobre vermelho-vivo",
+        "razao": "4,2",
+        "fg": "#FFFFFF",
+        "bg": "#F61622"
+      },
+      {
+        "texto": "branco pequeno sobre verde-whatsapp",
+        "razao": "2,5",
+        "fg": "#FFFFFF",
+        "bg": "#00C000"
+      },
+      {
+        "texto": "preto sobre vermelho-station em texto corrido",
+        "razao": "3,3",
+        "fg": "#000000",
+        "bg": "#C20000"
+      },
+      {
+        "texto": "sombra ou contorno escuro em texto escuro"
+      }
+    ]
+  },
+  "familias": [
+    {
+      "nome": "Montserrat",
+      "css": "Montserrat",
+      "uso": "todos os textos das peças",
+      "pesos": "Medium, SemiBold, Bold, ExtraBold e itálicos",
+      "onde": "Google Fonts",
+      "link": "https://fonts.google.com/specimen/Montserrat"
+    },
+    {
+      "nome": "Nunito Sans",
+      "css": "Nunito Sans",
+      "uso": "fonte do manual: documento institucional, fora das peças",
+      "pesos": "Light a Black",
+      "onde": "Google Fonts",
+      "link": "https://fonts.google.com/specimen/Nunito+Sans"
+    },
+    {
+      "nome": "Intelo",
+      "css": "Intelo",
+      "uso": "apareceu nos ADS de outubro e novembro; não usar em peça nova",
+      "pesos": "Medium, Bold, ExtraBold",
+      "onde": "Origem e licença a confirmar",
+      "link": null,
+      "disponivel": false
+    }
+  ],
+  "familiaPrincipal": "Montserrat",
+  "fontesGoogle": [
+    {
+      "nome": "Montserrat",
+      "pesos": [
+        400,
+        500,
+        700,
+        800
+      ]
+    },
+    {
+      "nome": "Nunito Sans",
+      "pesos": [
+        400
+      ]
+    }
+  ],
+  "estilos": [
+    {
+      "papel": "Número de oferta",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 150,
+      "entrelinha": 0.85
+    },
+    {
+      "papel": "Título 1",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 78,
+      "entrelinha": 0.98
+    },
+    {
+      "papel": "Título 2",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 58,
+      "entrelinha": 1
+    },
+    {
+      "papel": "Subtítulo",
+      "familia": "Montserrat",
+      "peso": "Medium",
+      "wght": 500,
+      "italico": false,
+      "px": 38,
+      "entrelinha": 1.15
+    },
+    {
+      "papel": "Selo e pílula",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 30,
+      "entrelinha": 1
+    },
+    {
+      "papel": "CTA",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 30,
+      "entrelinha": 1
+    },
+    {
+      "papel": "Corpo",
+      "familia": "Montserrat",
+      "peso": "Medium",
+      "wght": 500,
+      "italico": false,
+      "px": 30,
+      "entrelinha": 1.25
+    },
+    {
+      "papel": "Apoio de preço",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 26,
+      "entrelinha": 1.15
+    },
+    {
+      "papel": "Legal",
+      "familia": "Montserrat",
+      "peso": "Medium",
+      "wght": 500,
+      "italico": false,
+      "px": 18,
+      "entrelinha": 1.25
+    }
+  ],
+  "layouts": [
+    {
+      "codigo": "STN1",
+      "estrutura": "título à esquerda, pessoa ou animal, card preto vertical à direita, CTA e logo na base",
+      "quando": "ADS de oferta",
+      "src": "/clientes/station-net/img/ads-oferta.webp",
+      "alerta": "Só estrutura: os apps da peça não são do plano de entrada, e o destaque agora é amarelo"
+    },
+    {
+      "codigo": "STN2",
+      "estrutura": "caixa de vidro com alerta ou notificação, oferta ao lado, CTA e logo na base",
+      "quando": "ADS de quebra de padrão",
+      "src": "/clientes/station-net/img/ads-alerta.webp",
+      "alerta": "Só estrutura: velocidade, preço e apps da peça não são do mesmo plano"
+    },
+    {
+      "codigo": "STN3",
+      "estrutura": "foto cheia, título no terço inferior, queda escura, logo no canto",
+      "quando": "feed de relacionamento e datas",
+      "src": "/clientes/station-net/img/feed-pai-conexao.webp"
+    },
+    {
+      "codigo": "STN4",
+      "estrutura": "fundo vermelho, símbolo gigante, objeto ou recorte central",
+      "quando": "feed de SVA, data, Indique",
+      "src": "/clientes/station-net/img/feed-criancas.webp"
+    },
+    {
+      "codigo": "STN5",
+      "estrutura": "título em cima, cards brancos em lista",
+      "quando": "dicas, depoimentos",
+      "src": "/clientes/station-net/img/feed-viloes.webp"
+    },
+    {
+      "codigo": "STN6",
+      "estrutura": "carrossel com objeto que atravessa os slides, logo pequeno e seta",
+      "quando": "Indique, novelas, app",
+      "src": "/clientes/station-net/img/carrossel-1.webp",
+      "alerta": "Só estrutura: prêmio do Indique e Ganhe a confirmar com o account"
+    }
+  ],
+  "arquivos": [
+    {
+      "titulo": "Todos os logos",
+      "descricao": "SVGs oficiais em um ZIP",
+      "href": "/clientes/station-net/arquivos/station-net-logos.zip",
+      "tamanho": "28 KB",
+      "ext": "zip"
+    },
+    {
+      "titulo": "Amostras do VectorCraft",
+      "descricao": "Cores e degradês STN",
+      "href": "/clientes/station-net/arquivos/station-net-cores.vcswatches",
+      "tamanho": "10 KB",
+      "ext": "vcswatches"
+    },
+    {
+      "titulo": "Cores em ASE",
+      "descricao": "Paleta para Illustrator e Photoshop",
+      "href": "/clientes/station-net/arquivos/station-net-cores.ase",
+      "tamanho": "1 KB",
+      "ext": "ase"
+    },
+    {
+      "titulo": "Aparências do VectorCraft",
+      "descricao": "Fundo vermelho, fundo noite, card preto e pílula amarela",
+      "href": "/clientes/station-net/arquivos/station-net-estilos.vcstyles",
+      "tamanho": "4 KB",
+      "ext": "vcstyles"
+    },
+    {
+      "titulo": "Símbolos do VectorCraft",
+      "descricao": "100 símbolos: logos, fundos, cards, pílulas, botão, números e blocos de planos",
+      "href": "/clientes/station-net/arquivos/station-net-simbolos.vectorcraft",
+      "tamanho": "1,3 MB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Brand kit editável",
+      "descricao": "Arquivo completo no VectorCraft",
+      "href": "/clientes/station-net/arquivos/station-net-brand-kit.vectorcraft",
+      "tamanho": "7,8 MB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Fundo oficial v1",
+      "descricao": "Vermelho com bokeh, 1080 x 1350",
+      "href": "/clientes/station-net/arquivos/station-net-fundo-v1.png",
+      "tamanho": "474 KB",
+      "ext": "png"
+    },
+    {
+      "titulo": "Fundo oficial v2",
+      "descricao": "Vermelho com faixa diagonal, 1080 x 1350",
+      "href": "/clientes/station-net/arquivos/station-net-fundo-v2.png",
+      "tamanho": "273 KB",
+      "ext": "png"
+    },
+    {
+      "titulo": "Guia em PDF",
+      "descricao": "14 páginas do kit",
+      "href": "/clientes/station-net/arquivos/station-net-guia.pdf",
+      "tamanho": "2,9 MB",
+      "ext": "pdf"
+    }
+  ],
+  "elementos": [
+    {
+      "legenda": "Símbolo gigante, card de oferta, números com \"mega\", botão, pílulas, balão, item de lista e grafismos. Oferta de exemplo",
+      "src": "/clientes/station-net/img/station-net-elementos.webp"
+    },
+    {
+      "legenda": "Exemplo de ADS montado só com os elementos da marca. Oferta de exemplo: preço vigente na Central de Clientes. Foto do manual do cliente, uso em anúncio a confirmar",
+      "src": "/clientes/station-net/img/station-net-exemplo-1080.webp"
+    }
+  ],
+  "planos": [
+    {
+      "legenda": "Bloco vertical em negativo, sobre preto ou noite. Valores de exemplo",
+      "src": "/clientes/station-net/img/station-net-planos-vertical-negativo.webp"
+    },
+    {
+      "legenda": "Bloco vertical em positivo, sobre fundo claro. Valores de exemplo",
+      "src": "/clientes/station-net/img/station-net-planos-vertical-positivo.webp"
+    },
+    {
+      "legenda": "Bloco horizontal em negativo. Velocidade primeiro, depois benefício e preço",
+      "src": "/clientes/station-net/img/station-net-planos-horizontal-negativo.webp"
+    },
+    {
+      "legenda": "Bloco horizontal em positivo. O valor após o vencimento sempre acompanha",
+      "src": "/clientes/station-net/img/station-net-planos-horizontal-positivo.webp"
+    }
+  ],
+  "gosta": "Vermelho forte com luz na cena, gente real, humor de rotina e assuntos da cidade, como a Oktoberfest e o Dia de Duque de Caxias. Oferta direta, com a maior velocidade em destaque.",
+  "naoGosta": "",
+  "licoes": [
+    "O logo em vetor foi traçado do PNG do cliente. Para fachada, frota ou adesivo grande, pedir o arquivo original antes.",
+    "Conferir a ortografia da arte antes de enviar: peças antigas saíram com erro de digitação.",
+    "Os números 300, 500 e 700 são caminhos. Velocidade nova precisa ser gerada com o mesmo corte.",
+    "Logo de streaming só do arquivo oficial e só do plano anunciado. Autorização de uso a confirmar com o account."
+  ],
+  "html": {
+    "regras": "<ul>\n<li>ADS: sempre a maior velocidade pelo menor preço, e a linha criativa é validada antes com o account ou o gestor.</li>\n<li>Velocidade, preço e SVA do mesmo bloco são sempre do mesmo plano. Wi-Fi 6 só em 700 Mega e nos planos VIP.</li>\n<li>Montserrat em todas as peças. Nunito Sans só em documento institucional e Intelo não entra em peça nova.</li>\n</ul>\n",
+    "essencia": "<ul>\n<li><strong>O que fazemos:</strong> internet 100% fibra para casa e empresa em Duque de Caxias e Ilha de Paquetá</li>\n<li><strong>Promessa:</strong> muito mais do que só internet</li>\n<li><strong>Diferenciais reais:</strong> provedor pioneiro em Caxias, data center próprio, atendimento humanizado e local, streamings inclusos, app próprio</li>\n<li><strong>Personalidade:</strong> próxima, rápida, segura / nunca: fria, técnica demais, genérica <span class=\"ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium whitespace-nowrap text-amber-800\">sugerido</span></li>\n</ul>\n",
+    "publico": "<p>Famílias de Duque de Caxias (Vila Maria Helena, Saracuruna, Jardim Primavera, Pilar, Parque Santo Antônio, Santo Antônio e Cidade dos Meninos) e da Ilha de Paquetá. Idosos valorizam o telefone fixo, principalmente em Paquetá. Sempre citar a área atendida quando a peça falar de cobertura.</p>\n",
+    "voz": "<ul>\n<li><strong>Tom:</strong> direto, bem-humorado e de bairro, com pergunta ou virada no título</li>\n<li><strong>Regras fixas:</strong> linguagem humana, frases curtas, nunca usar travessão, &quot;até X Mega&quot; em promessa</li>\n<li><strong>Frases reais:</strong> &quot;Tudo resolvido antes do café esfriar.&quot; · &quot;O rolê acabou. O upload ainda tá em 37%?&quot; · &quot;Mais do que suporte, uma equipe pronta para cuidar de você.&quot;</li>\n<li><strong>Exemplo ruim:</strong> &quot;Última chance de ter a melhor internet da sua região!&quot; (superlativo sem prova e urgência falsa)</li>\n</ul>\n",
+    "logo": "<ul>\n<li><strong>Preferencial:</strong> branco, sobre vermelho, vinho ou foto escura. <strong>Em fundo claro:</strong> vermelho #C20000. <strong>Colorido:</strong> só sobre escuro (texto branco); sobre azul o petróleo some. <strong>Preto e cinza:</strong> só em restrição de impressão</li>\n<li><strong>Proteção:</strong> altura do T de NET. <strong>Mínimo:</strong> 200 px ou 3,5 cm</li>\n<li><strong>Proibido:</strong> trocar cores, posição, proporção ou tipografia, contorno, rotação, distorção</li>\n<li>O vetor foi traçado do PNG branco do cliente e vale até chegar o arquivo original. O PNG vermelho antigo (logovermelho.png) está inclinado: não usar.</li>\n</ul>\n",
+    "cores": "<p>Proporções são leitura das peças <span class=\"ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium whitespace-nowrap text-amber-800\">sugerido</span>.</p>\n",
+    "tipografia": "<p>Título em ExtraBold com entreletra fechada; frase de virada em itálico. Número do plano maior que o preço. Nunca sombra em texto escuro.</p>\n",
+    "elementos": "<ul>\n<li><strong>Fundos:</strong> vermelho com faixas diagonais e bokeh (fundos oficiais v1 e v2, em Arquivos); símbolo gigante recortado, tom sobre tom</li>\n<li><strong>Card de oferta:</strong> preto, cantos bem redondos, &quot;Planos de até&quot;, número com &quot;mega&quot; cortando os zeros, preço, apps</li>\n<li><strong>Apps:</strong> quadrados de canto redondo, 3 a 5 por peça, só logo oficial</li>\n<li><strong>Pílulas:</strong> amarela (data ou tema), preta ou vermelha (Wi-Fi), branca (chamada)</li>\n<li><strong>CTA:</strong> botão verde com ícone do WhatsApp, &quot;Assine hoje mesmo!&quot;</li>\n<li><strong>Apoio:</strong> fileira de 7 pontos, hachura diagonal fina, Wi-Fi 3D vermelho brilhante, caixa de vidro, palavra repetida em contorno</li>\n<li><strong>Mascote:</strong> não tem</li>\n</ul>\n",
+    "imagem": "<ul>\n<li><strong>Estilo:</strong> gente real sorrindo em casa ou na rua, luz vermelha na cena, queda para vermelho ou preto embaixo, fundo desfocado</li>\n<li><strong>Pessoas:</strong> famílias, pai e filho, amigos, técnico de uniforme vermelho, atendente com headset</li>\n<li><strong>Evitar:</strong> pôster ou cena de série sem autorização registrada no brief, rosto coberto por texto, vermelho sobre vermelho</li>\n<li><strong>Base de prompt:</strong> <code>cena brasileira real, luz quente com recorte de luz vermelha, profundidade de campo curta, terço inferior escuro e limpo para texto, sem texto</code></li>\n</ul>\n",
+    "layouts": "",
+    "ofertas": "<ul>\n<li><strong>ADS: sempre a maior velocidade pelo menor preço; validar a linha criativa com o account ou gestor antes</strong></li>\n<li>A velocidade e o preço do mesmo bloco têm de ser do mesmo plano. &quot;Até 700 Mega&quot; com &quot;a partir de&quot; só com texto legal e sem SVA que não esteja no plano de entrada</li>\n<li>Wi-Fi 6 só em 700 Mega e planos VIP</li>\n<li>Dois preços: até e após o vencimento. Legal: &quot;*Valores válidos para pagamentos até a data de vencimento.&quot; e &quot;*Consulte condições e viabilidade.&quot;</li>\n<li>Preço e plano vigente ficam na Central de Clientes. Use os blocos de planos do kit como modelo.</li>\n</ul>\n",
+    "svas": "<table>\n<thead>\n<tr>\n<th>SVA</th>\n<th>Regras</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Ubook+</td>\n<td>incluso nos nove planos residenciais (site)</td>\n</tr>\n<tr>\n<td>Apps Standard</td>\n<td>1 ou 2 conforme o plano; lista no site</td>\n</tr>\n<tr>\n<td>Apps Top (Disney+, HBO Max, Prime Video, Cindie)</td>\n<td>só nos planos que incluem, por 12 meses</td>\n</tr>\n<tr>\n<td>Globoplay (padrão com anúncio)</td>\n<td>planos Com Globoplay e VIP, 12 meses</td>\n</tr>\n<tr>\n<td>Deezer</td>\n<td>Advanced; incluso só no empresarial 700</td>\n</tr>\n</tbody></table>\n<p>Logos sempre do arquivo oficial. Autorização de uso dos logos: <span class=\"ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium whitespace-nowrap text-amber-800\">confirmar</span>.</p>\n"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "substituir": {
+    "Famílias das áreas atendidas de Caxias e Paquetá; idosos que valorizam o telefone fixo [cliente]. Objetivo do cliente: novas vendas e upgrade da base; problema: leads fora da área de cobertura [cliente]. Persona completa: skill `persona-cliente`, ainda não feita.": "Famílias de Duque de Caxias (Vila Maria Helena, Saracuruna, Jardim Primavera, Pilar, Parque Santo Antônio, Santo Antônio e Cidade dos Meninos) e da Ilha de Paquetá. Idosos valorizam o telefone fixo, principalmente em Paquetá. Sempre citar a área atendida quando a peça falar de cobertura.",
+    " (decisão do usuário, 24/11/2026)": "",
+    "- Planos e Black Friday: `regras-ia/cliente.md`": "- Preço e plano vigente ficam na Central de Clientes. Use os blocos de planos do kit como modelo.",
+    "\"Até 700 Mega\" com \"a partir de R$ 79,99\" só com texto legal e sem SVA que não esteja no plano de R$ 79,99": "\"Até 700 Mega\" com \"a partir de\" só com texto legal e sem SVA que não esteja no plano de entrada",
+    " Provisório até o cliente mandar o original.": "",
+    "- Vetor traçado do PNG branco (99,4% de coincidência), provisório até o cliente mandar o original. O PNG vermelho recebido está inclinado 0,7 grau: não usar.": "- O vetor foi traçado do PNG branco do cliente e vale até chegar o arquivo original. O PNG vermelho antigo (logovermelho.png) está inclinado: não usar.",
+    "(PNGs oficiais v1 e v2)": "(fundos oficiais v1 e v2, em Arquivos)",
+    "pôster ou cena de série sem exceção autorizada": "pôster ou cena de série sem autorização registrada no brief"
+  },
+  "regras": [
+    "ADS: sempre a maior velocidade pelo menor preço, e a linha criativa é validada antes com o account ou o gestor.",
+    "Velocidade, preço e SVA do mesmo bloco são sempre do mesmo plano. Wi-Fi 6 só em 700 Mega e nos planos VIP.",
+    "Montserrat em todas as peças. Nunito Sans só em documento institucional e Intelo não entra em peça nova."
+  ],
+  "faca": [
+    "Vermelho dominante, com o símbolo gigante recortado em tom sobre tom",
+    "Montserrat ExtraBold nos títulos, com uma virada em amarelo",
+    "Card preto arredondado com o número do plano, \"mega\" cortando os zeros, e o preço em texto único",
+    "Logo branco sobre vermelho, vinho ou foto escura; vermelho em fundo claro",
+    "Botão verde \"Assine hoje mesmo!\" sempre com o ícone do WhatsApp"
+  ],
+  "evite": [
+    "Título vermelho sobre foto escura ou fundo vermelho: usar branco e amarelo",
+    "\"mega\" vermelho sobre vermelho: nesse fundo ele é amarelo",
+    "Logo colorido em fundo claro ou sobre azul",
+    "Azul como cor de peça de varejo: ele é institucional e B2B",
+    "Superlativo e urgência sem prova, como \"a melhor da região\" e \"última chance\"",
+    "Pôster ou cena de série sem autorização registrada"
+  ],
+  "logos": [
+    { "titulo": "Branco", "quando": "Preferencial: sobre vermelho, vinho ou foto escura", "fundo": "#C20000", "arquivo": "marca/logotipo/svg/station-net-negativo-branco.svg" },
+    { "titulo": "Vermelho", "quando": "Fundo branco ou claro", "fundo": "#FFFFFF", "arquivo": "marca/logotipo/svg/station-net-vermelho.svg" },
+    { "titulo": "Colorido", "quando": "Só sobre preto ou fundo muito escuro", "fundo": "#000000", "arquivo": "marca/logotipo/svg/station-net-negativo-colorido.svg" },
+    { "titulo": "Símbolo branco", "quando": "Avatar, app e grafismo sobre vermelho", "fundo": "#7C0B13", "arquivo": "marca/logotipo/svg/station-net-icone-branco.svg" },
+    { "titulo": "Símbolo vermelho", "quando": "Símbolo sobre fundo claro", "fundo": "#FFFFFF", "arquivo": "marca/logotipo/svg/station-net-icone-vermelho.svg" },
+    { "titulo": "Símbolo colorido", "quando": "Só sobre preto ou fundo muito escuro", "fundo": "#000000", "arquivo": "marca/logotipo/svg/station-net-icone-colorido.svg" },
+    { "titulo": "Preto", "quando": "Uso restrito: gravação e impressão em uma cor", "fundo": "#FFFFFF", "arquivo": "marca/logotipo/svg/station-net-preto.svg" },
+    { "titulo": "Cinza", "quando": "Uso restrito: marca d'água e escala de cinza", "fundo": "#FFFFFF", "arquivo": "marca/logotipo/svg/station-net-cinza.svg" }
+  ],
+  "fontes": {
+    "Intelo": { "onde": "Origem e licença a confirmar" }
+  },
+  "capa": {
+    "gradiente": "fundo-vermelho",
+    "logo": "marca/logotipo/svg/station-net-negativo-branco.svg"
+  },
+  "elementos": [
+    { "origem": "curadoria/station-net/station-net-elementos.png", "legenda": "Símbolo gigante, card de oferta, números com \"mega\", botão, pílulas, balão, item de lista e grafismos. Oferta de exemplo" },
+    { "origem": "marca/brand-kit/apresentacao/station-net-exemplo-1080.png", "legenda": "Exemplo de ADS montado só com os elementos da marca. Oferta de exemplo: preço vigente na Central de Clientes. Foto do manual do cliente, uso em anúncio a confirmar" }
+  ],
+  "planos": [
+    { "origem": "curadoria/station-net/station-net-planos-vertical-negativo.png", "legenda": "Bloco vertical em negativo, sobre preto ou noite. Valores de exemplo" },
+    { "origem": "curadoria/station-net/station-net-planos-vertical-positivo.png", "legenda": "Bloco vertical em positivo, sobre fundo claro. Valores de exemplo" },
+    { "origem": "curadoria/station-net/station-net-planos-horizontal-negativo.png", "legenda": "Bloco horizontal em negativo. Velocidade primeiro, depois benefício e preço" },
+    { "origem": "curadoria/station-net/station-net-planos-horizontal-positivo.png", "legenda": "Bloco horizontal em positivo. O valor após o vencimento sempre acompanha" }
+  ],
+  "layouts": {
+    "STN1": { "origem": "regras-ia/marca/brand-kit-2026-11/producao/assets/referencias/ads-oferta.jpg", "alerta": "Só estrutura: os apps da peça não são do plano de entrada, e o destaque agora é amarelo" },
+    "STN2": { "origem": "regras-ia/marca/brand-kit-2026-11/producao/assets/referencias/ads-alerta.jpg", "alerta": "Só estrutura: velocidade, preço e apps da peça não são do mesmo plano" },
+    "STN3": "regras-ia/marca/brand-kit-2026-11/producao/assets/referencias/feed-pai-conexao.jpg",
+    "STN4": "regras-ia/marca/brand-kit-2026-11/producao/assets/referencias/feed-criancas.jpg",
+    "STN5": "regras-ia/marca/brand-kit-2026-11/producao/assets/referencias/feed-viloes.jpg",
+    "STN6": { "origem": "regras-ia/marca/brand-kit-2026-11/producao/assets/referencias/carrossel-1.jpg", "alerta": "Só estrutura: prêmio do Indique e Ganhe a confirmar com o account" }
+  },
+  "arquivos": [
+    { "titulo": "Amostras do VectorCraft", "descricao": "Cores e degradês STN", "origem": "marca/brand-kit/editaveis/bibliotecas/station-net-cores.vcswatches" },
+    { "titulo": "Cores em ASE", "descricao": "Paleta para Illustrator e Photoshop", "origem": "marca/brand-kit/editaveis/bibliotecas/station-net-cores.ase" },
+    { "titulo": "Aparências do VectorCraft", "descricao": "Fundo vermelho, fundo noite, card preto e pílula amarela", "origem": "marca/brand-kit/editaveis/bibliotecas/station-net-estilos.vcstyles" },
+    { "titulo": "Símbolos do VectorCraft", "descricao": "100 símbolos: logos, fundos, cards, pílulas, botão, números e blocos de planos", "origem": "marca/brand-kit/editaveis/bibliotecas/station-net-simbolos.vectorcraft" },
+    { "titulo": "Brand kit editável", "descricao": "Arquivo completo no VectorCraft", "origem": "marca/brand-kit/editaveis/station-net-brand-kit.vectorcraft" },
+    { "titulo": "Fundo oficial v1", "descricao": "Vermelho com bokeh, 1080 x 1350", "origem": "marca/brand-kit/brand-hub/station-net-fundo-v1.png" },
+    { "titulo": "Fundo oficial v2", "descricao": "Vermelho com faixa diagonal, 1080 x 1350", "origem": "marca/brand-kit/brand-hub/station-net-fundo-v2.png" },
+    { "titulo": "Guia em PDF", "descricao": "14 páginas do kit", "origem": "marca/brand-kit/brand-hub/station-net-guia.pdf" }
+  ],
+  "licoes": [
+    "O logo em vetor foi traçado do PNG do cliente. Para fachada, frota ou adesivo grande, pedir o arquivo original antes.",
+    "Conferir a ortografia da arte antes de enviar: peças antigas saíram com erro de digitação.",
+    "Os números 300, 500 e 700 são caminhos. Velocidade nova precisa ser gerada com o mesmo corte.",
+    "Logo de streaming só do arquivo oficial e só do plano anunciado. Autorização de uso a confirmar com o account."
+  ],
+  "gosta": "Vermelho forte com luz na cena, gente real, humor de rotina e assuntos da cidade, como a Oktoberfest e o Dia de Duque de Caxias. Oferta direta, com a maior velocidade em destaque."
+}

@@ -1,0 +1,442 @@
+{
+  "format": "vcswatches",
+  "version": 1,
+  "name": "Station Net / Cores",
+  "swatches": [
+    {
+      "name": "STN / fundo-vermelho",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.7607843,
+                "g": 0.0,
+                "b": 0.0
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vermelho-station"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.4862745,
+                "g": 0.043137256,
+                "b": 0.07450981
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vinho"
+            }
+          ]
+        },
+        "angle": -90.0
+      },
+      "global": false,
+      "spot": false
+    },
+    {
+      "name": "STN / fundo-fechado",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.7607843,
+                "g": 0.0,
+                "b": 0.0
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vermelho-station"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.6745098,
+                "g": 0.11372549,
+                "b": 0.11372549
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vermelho-fechado"
+            }
+          ]
+        },
+        "angle": -90.0
+      },
+      "global": false,
+      "spot": false
+    },
+    {
+      "name": "STN / fundo-rubi",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.8392157,
+                "g": 0.13333334,
+                "b": 0.18039216
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vermelho-rubi"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.7607843,
+                "g": 0.0,
+                "b": 0.0
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vermelho-station"
+            }
+          ]
+        },
+        "angle": -90.0
+      },
+      "global": false,
+      "spot": false
+    },
+    {
+      "name": "STN / fundo-noite",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.4862745,
+                "g": 0.043137256,
+                "b": 0.07450981
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vinho"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.12941177,
+                "g": 0.007843138,
+                "b": 0.003921569
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / noite"
+            }
+          ]
+        },
+        "angle": -45.0
+      },
+      "global": false,
+      "spot": false
+    },
+    {
+      "name": "STN / luz-viva",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Radial",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.9647059,
+                "g": 0.08627451,
+                "b": 0.13333334
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vermelho-vivo"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.7607843,
+                "g": 0.0,
+                "b": 0.0
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "STN / vermelho-station"
+            }
+          ]
+        },
+        "angle": 0.0
+      },
+      "global": false,
+      "spot": false
+    }
+  ],
+  "groups": [
+    {
+      "name": "STN / Cores",
+      "swatches": [
+        {
+          "name": "STN / vermelho-station",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.7607843,
+              "g": 0.0,
+              "b": 0.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / vermelho-vivo",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.9647059,
+              "g": 0.08627451,
+              "b": 0.13333334
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / vermelho-rubi",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.8392157,
+              "g": 0.13333334,
+              "b": 0.18039216
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / vermelho-fechado",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.6745098,
+              "g": 0.11372549,
+              "b": 0.11372549
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / vinho",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.4862745,
+              "g": 0.043137256,
+              "b": 0.07450981
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / noite",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.12941177,
+              "g": 0.007843138,
+              "b": 0.003921569
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / preto",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.0,
+              "g": 0.0,
+              "b": 0.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / branco",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / amarelo-destaque",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 1.0,
+              "g": 0.84705883,
+              "b": 0.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / amarelo-luz",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 1.0,
+              "g": 0.9411765,
+              "b": 0.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / azul-station",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.1882353,
+              "g": 0.48235294,
+              "b": 0.7058824
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / azul-profundo",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.05882353,
+              "g": 0.34901962,
+              "b": 0.5803922
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / azul-claro",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.4,
+              "g": 0.63529414,
+              "b": 0.8980392
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / azul-eletrico",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.14901961,
+              "g": 0.5254902,
+              "b": 1.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / cinza-texto",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.46666667,
+              "g": 0.46666667,
+              "b": 0.46666667
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / gelo",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.95686275,
+              "g": 0.95686275,
+              "b": 0.95686275
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "STN / verde-whatsapp",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.0,
+              "g": 0.7529412,
+              "b": 0.0
+            }
+          },
+          "global": true,
+          "spot": false
+        }
+      ]
+    }
+  ]
+}
