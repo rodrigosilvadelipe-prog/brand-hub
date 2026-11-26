@@ -1,0 +1,580 @@
+{
+  "slug": "maisnet",
+  "nome": "MaisNet",
+  "sigla": "MN",
+  "status": "aprovado",
+  "atualizado": "2026-11-25",
+  "fundo": "linear-gradient(180deg, #0B1426 0%, #0A2E6E 100%)",
+  "capa": {
+    "logo": "/clientes/maisnet/logo/maisnet-horizontal-negativo.svg",
+    "slogan": null
+  },
+  "faca": [
+    "Dê protagonismo à velocidade; apresente o preço em seguida.",
+    "Use o logo oficial em curvas e preserve sua área de proteção.",
+    "Alterne fundos claros e escuros quando previsto no lote.",
+    "Escreva como quem conversa com um vizinho.",
+    "Reaproveite símbolos e estilos do kit aprovado."
+  ],
+  "evite": [
+    "Texto branco sobre laranja ou laranja sobre fundo claro.",
+    "Recolorir o + de azul na marca colorida.",
+    "Repetir a mesma estrutura em peças consecutivas.",
+    "Superlativos sem prova, urgência falsa ou travessão.",
+    "Tratar exemplos históricos como ofertas vigentes."
+  ],
+  "logos": [
+    {
+      "titulo": "Horizontal positivo",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "src": "/clientes/maisnet/logo/maisnet-horizontal-positivo.svg"
+    },
+    {
+      "titulo": "Horizontal negativo",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "src": "/clientes/maisnet/logo/maisnet-horizontal-negativo.svg"
+    },
+    {
+      "titulo": "Horizontal branco",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "src": "/clientes/maisnet/logo/maisnet-horizontal-branco.svg"
+    },
+    {
+      "titulo": "Horizontal azul",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "src": "/clientes/maisnet/logo/maisnet-horizontal-azul.svg"
+    },
+    {
+      "titulo": "Vertical positivo",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "src": "/clientes/maisnet/logo/maisnet-vertical-positivo.svg"
+    },
+    {
+      "titulo": "Vertical negativo",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "src": "/clientes/maisnet/logo/maisnet-vertical-negativo.svg"
+    },
+    {
+      "titulo": "Simbolo positivo",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "src": "/clientes/maisnet/logo/maisnet-simbolo-positivo.svg"
+    },
+    {
+      "titulo": "Simbolo negativo",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "src": "/clientes/maisnet/logo/maisnet-simbolo-negativo.svg"
+    },
+    {
+      "titulo": "Simbolo branco",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "src": "/clientes/maisnet/logo/maisnet-simbolo-branco.svg"
+    },
+    {
+      "titulo": "Simbolo azul",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "src": "/clientes/maisnet/logo/maisnet-simbolo-azul.svg"
+    }
+  ],
+  "cores": [
+    {
+      "nome": "Azul MaisNet",
+      "hex": "#0A2E6E",
+      "rgb": "10 46 110",
+      "papel": "fundo institucional, títulos sobre claro",
+      "proporcao": "35%",
+      "pct": 35,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Noite",
+      "hex": "#0B1426",
+      "rgb": "11 20 38",
+      "papel": "fundo de oferta, texto",
+      "proporcao": "25%",
+      "pct": 25,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Azul Sinal",
+      "hex": "#1F6FEB",
+      "rgb": "31 111 235",
+      "papel": "fundo de dica, ícones",
+      "proporcao": "10%",
+      "pct": 10,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Laranja MaisNet",
+      "hex": "#FF6B1A",
+      "rgb": "255 107 26",
+      "papel": "\"+\", CTA, velocidade, preço, selo",
+      "proporcao": "10% (cor de conversão)",
+      "pct": 10,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Céu",
+      "hex": "#CFE0FF",
+      "rgb": "207 224 255",
+      "papel": "fundo claro azulado, cards",
+      "proporcao": "claros: 20% somados",
+      "pct": 20,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Névoa",
+      "hex": "#F5F7FB",
+      "rgb": "245 247 251",
+      "papel": "off-white",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Laranja claro",
+      "hex": "#FFE6D6",
+      "rgb": "255 230 214",
+      "papel": "fundo claro quente",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Onda clara",
+      "hex": "#8DB8FF",
+      "rgb": "141 184 255",
+      "papel": "detalhe sobre escuro",
+      "proporcao": "pontual",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Grafite",
+      "hex": "#47536B",
+      "rgb": "71 83 107",
+      "papel": "apoio e legal sobre claro",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Branco",
+      "hex": "#FFFFFF",
+      "rgb": "255 255 255",
+      "papel": "texto sobre escuro, cards",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    }
+  ],
+  "gradientes": [
+    {
+      "nome": "fundo-noite",
+      "css": "linear-gradient(180deg, #0B1426 0%, #0A2E6E 100%)",
+      "direcao": "de cima para baixo, da noite para o azul MaisNet"
+    },
+    {
+      "nome": "fundo-sinal",
+      "css": "linear-gradient(135deg, #0A2E6E 0%, #1F6FEB 100%)",
+      "direcao": "diagonal, do azul MaisNet para o azul sinal"
+    },
+    {
+      "nome": "fundo-ceu",
+      "css": "linear-gradient(180deg, #F5F7FB 0%, #CFE0FF 100%)",
+      "direcao": "de cima para baixo, da névoa para o céu"
+    },
+    {
+      "nome": "fundo-por-do-sol",
+      "css": "linear-gradient(180deg, #FFE6D6 0%, #F5F7FB 100%)",
+      "direcao": "de cima para baixo, do laranja claro para a névoa (feed claro quente)"
+    }
+  ],
+  "contraste": {
+    "ok": [
+      {
+        "texto": "branco sobre azul-maisnet (12,9:1), noite (18,4:1) e azul-sinal (4,6:1, título ou texto acima de 24 px)",
+        "razao": null,
+        "fg": "#FFFFFF",
+        "bg": "#0A2E6E"
+      },
+      {
+        "texto": "noite ou azul-maisnet sobre névoa, céu, laranja-claro e branco",
+        "razao": null,
+        "fg": "#0B1426",
+        "bg": "#F5F7FB"
+      },
+      {
+        "texto": "noite sobre laranja-maisnet (6,5:1): texto de CTA e selo",
+        "razao": null,
+        "fg": "#0B1426",
+        "bg": "#FF6B1A"
+      },
+      {
+        "texto": "laranja-maisnet sobre noite (6,5:1) e sobre azul-maisnet (4,5:1, só número, preço e palavra grande)",
+        "razao": null,
+        "fg": "#FF6B1A",
+        "bg": "#0B1426"
+      },
+      {
+        "texto": "onda-clara sobre noite: detalhe e rótulo pequeno",
+        "razao": null,
+        "fg": "#8DB8FF"
+      }
+    ],
+    "nao": [
+      {
+        "texto": "branco sobre laranja-maisnet (2,8:1)",
+        "razao": null,
+        "fg": "#FFFFFF",
+        "bg": "#FF6B1A"
+      },
+      {
+        "texto": "laranja-maisnet sobre branco, névoa ou céu em texto (abaixo de 3:1)",
+        "razao": null,
+        "fg": "#FF6B1A",
+        "bg": "#FFFFFF"
+      },
+      {
+        "texto": "azul-sinal sobre azul-maisnet em texto",
+        "razao": null,
+        "fg": "#1F6FEB",
+        "bg": "#0A2E6E"
+      },
+      {
+        "texto": "grafite sobre azul ou noite",
+        "razao": null,
+        "fg": "#47536B",
+        "bg": "#0B1426"
+      }
+    ]
+  },
+  "familias": [
+    {
+      "nome": "Montserrat",
+      "css": "Montserrat",
+      "uso": "logo, títulos, velocidade, preço, selos e CTA",
+      "pesos": "SemiBold, Bold, ExtraBold e Black",
+      "onde": "Google Fonts",
+      "link": "https://fonts.google.com/specimen/Montserrat"
+    },
+    {
+      "nome": "Inter",
+      "css": "Inter",
+      "uso": "texto corrido, apoio, legendas e legal",
+      "pesos": "Regular, Medium e SemiBold",
+      "onde": "Google Fonts",
+      "link": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "familiaPrincipal": "Montserrat",
+  "fontesGoogle": [
+    {
+      "nome": "Montserrat",
+      "pesos": [
+        400,
+        700,
+        800,
+        900
+      ]
+    },
+    {
+      "nome": "Inter",
+      "pesos": [
+        400
+      ]
+    }
+  ],
+  "estilos": [
+    {
+      "papel": "Número de oferta",
+      "familia": "Montserrat",
+      "peso": "Black",
+      "wght": 900,
+      "italico": false,
+      "px": 240,
+      "entrelinha": 0.85
+    },
+    {
+      "papel": "Título 1",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 88,
+      "entrelinha": 1
+    },
+    {
+      "papel": "Título 2",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 64,
+      "entrelinha": 1.05
+    },
+    {
+      "papel": "Subtítulo",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 40,
+      "entrelinha": 1.15
+    },
+    {
+      "papel": "Selo e pílula",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 26,
+      "entrelinha": 1
+    },
+    {
+      "papel": "CTA",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 32,
+      "entrelinha": 1
+    },
+    {
+      "papel": "Corpo",
+      "familia": "Inter",
+      "peso": "Regular",
+      "wght": 400,
+      "italico": false,
+      "px": 30,
+      "entrelinha": 1.4
+    },
+    {
+      "papel": "Apoio de preço",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 28,
+      "entrelinha": 1.1
+    },
+    {
+      "papel": "Legal",
+      "familia": "Inter",
+      "peso": "Regular",
+      "wght": 400,
+      "italico": false,
+      "px": 18,
+      "entrelinha": 1.35
+    }
+  ],
+  "layouts": [
+    {
+      "codigo": "MN1",
+      "estrutura": "Tipografia dominante + \"+\" gigante recortado",
+      "quando": "data, frase de impacto (Proclamação)",
+      "src": "/clientes/maisnet/img/03-proclamacao.webp",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    {
+      "codigo": "MN2",
+      "estrutura": "Lista em cards brancos numerados sobre azul sinal",
+      "quando": "dica, passo a passo (Wi-Fi no lugar certo)",
+      "src": "/clientes/maisnet/img/02-wifi.webp",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    {
+      "codigo": "MN3",
+      "estrutura": "Foto sangrada + painel noite com cantos",
+      "quando": "pessoas, conscientização (Consciência Negra)",
+      "src": "/clientes/maisnet/img/04-consciencia-negra.webp",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    {
+      "codigo": "MN4",
+      "estrutura": "Símbolo central sobre névoa",
+      "quando": "campanha de saúde e data (Novembro Azul)",
+      "src": "/clientes/maisnet/img/01-novembro-azul.webp",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    {
+      "codigo": "MN5",
+      "estrutura": "Oferta: velocidade gigante, preço em bloco, pílulas, \"+\" 3D",
+      "quando": "comercial (Black Friday)",
+      "src": "/clientes/maisnet/img/05-black-friday.webp",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    {
+      "codigo": "MN6",
+      "estrutura": "Fotomontagem cinematográfica + oferta no rodapé",
+      "quando": "SVA e estreia (combo HBO Max)",
+      "src": "/clientes/maisnet/img/maisnet-ads-combo-hbo-max-06b.webp",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    }
+  ],
+  "arquivos": [
+    {
+      "titulo": "Todos os logos",
+      "descricao": "SVGs oficiais em um ZIP",
+      "href": "/clientes/maisnet/arquivos/maisnet-logos.zip",
+      "tamanho": "10 KB",
+      "ext": "zip"
+    },
+    {
+      "titulo": "Brand kit v2",
+      "descricao": "Board aprovado de identidade e aplicações.",
+      "href": "/clientes/maisnet/arquivos/maisnet-brand-kit-board.pdf",
+      "tamanho": "1013 KB",
+      "ext": "pdf"
+    },
+    {
+      "titulo": "Brand kit editável",
+      "descricao": "Arquivo nativo com pranchetas, símbolos, cores e estilos.",
+      "href": "/clientes/maisnet/arquivos/maisnet-brand-kit.vectorcraft",
+      "tamanho": "4,3 MB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Biblioteca de símbolos",
+      "descricao": "73 símbolos reutilizáveis no VectorCraft.",
+      "href": "/clientes/maisnet/arquivos/maisnet-simbolos.vectorcraft",
+      "tamanho": "704 KB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Paleta ASE",
+      "descricao": "Cores para aplicativos compatíveis com ASE.",
+      "href": "/clientes/maisnet/arquivos/maisnet-cores.ase",
+      "tamanho": "1 KB",
+      "ext": "ase"
+    },
+    {
+      "titulo": "Cores e degradês",
+      "descricao": "Amostras nativas do VectorCraft.",
+      "href": "/clientes/maisnet/arquivos/maisnet-cores.vcswatches",
+      "tamanho": "7 KB",
+      "ext": "vcswatches"
+    },
+    {
+      "titulo": "Estilos de texto",
+      "descricao": "Nove estilos para preservar a hierarquia.",
+      "href": "/clientes/maisnet/arquivos/maisnet-estilos.vcstyles",
+      "tamanho": "4 KB",
+      "ext": "vcstyles"
+    },
+    {
+      "titulo": "Exemplo de composição",
+      "descricao": "Prévia do MN5, com valores fictícios.",
+      "href": "/clientes/maisnet/arquivos/maisnet-exemplo-1080.png",
+      "tamanho": "76 KB",
+      "ext": "png"
+    },
+    {
+      "titulo": "Logos em PNG",
+      "descricao": "10 versões oficiais com transparência.",
+      "href": "/clientes/maisnet/arquivos/maisnet-logos-png.zip",
+      "tamanho": "198 KB",
+      "ext": "zip"
+    },
+    {
+      "titulo": "Ícones dos apps",
+      "descricao": "Arquivos existentes dos parceiros; uso conforme a oferta.",
+      "href": "/clientes/maisnet/arquivos/maisnet-apps.zip",
+      "tamanho": "52 KB",
+      "ext": "zip"
+    }
+  ],
+  "elementos": [
+    {
+      "legenda": "Elementos-assinatura: +, ondas, cards, pílulas e apps. Valores apenas demonstrativos.",
+      "src": "/clientes/maisnet/img/05.webp"
+    },
+    {
+      "legenda": "Exemplo editável MN5: velocidade antes do preço. Peça demonstrativa do kit v2.",
+      "src": "/clientes/maisnet/img/maisnet-exemplo-1080.webp"
+    }
+  ],
+  "planos": [
+    {
+      "legenda": "Vertical em fundo escuro. Modelos de composição; valores fictícios, não ofertas vigentes.",
+      "src": "/clientes/maisnet/img/12.webp"
+    },
+    {
+      "legenda": "Horizontal em fundo escuro. Modelos de composição; valores fictícios, não ofertas vigentes.",
+      "src": "/clientes/maisnet/img/13.webp"
+    },
+    {
+      "legenda": "Vertical em fundo claro. Modelos de composição; valores fictícios, não ofertas vigentes.",
+      "src": "/clientes/maisnet/img/14.webp"
+    },
+    {
+      "legenda": "Horizontal em fundo claro. Modelos de composição; valores fictícios, não ofertas vigentes.",
+      "src": "/clientes/maisnet/img/15.webp"
+    }
+  ],
+  "imagens": [
+    {
+      "legenda": "Família em casa, luz quente. Referência visual do kit; não representa pessoa real da marca.",
+      "src": "/clientes/maisnet/img/foto-hero.webp"
+    },
+    {
+      "legenda": "Amigos e entretenimento em casa. Referência visual do kit; não representa pessoa real da marca.",
+      "src": "/clientes/maisnet/img/foto-amigos.webp"
+    },
+    {
+      "legenda": "Ambiente empresarial e tecnologia. Referência visual do kit; não representa pessoa real da marca.",
+      "src": "/clientes/maisnet/img/foto-empresa.webp"
+    },
+    {
+      "legenda": "Comércio local e gente da cidade. Referência visual do kit; não representa pessoa real da marca.",
+      "src": "/clientes/maisnet/img/foto-loja.webp"
+    }
+  ],
+  "links": [
+    {
+      "titulo": "Site de referência da MaisNet",
+      "descricao": "Exemplo fictício aprovado: direção de fotografia, cores e linguagem.",
+      "href": "https://maisnet-site-exemplo.pages.dev"
+    }
+  ],
+  "gosta": "Quebra de padrão, fundos com textura, luz e profundidade e ofertas muito legíveis. Peças simples de tipografia convivem com fotomontagens de destaque.",
+  "naoGosta": "",
+  "licoes": [
+    "Use as referências históricas para linguagem e estrutura; cores, logos e condições seguem o kit atual.",
+    "O exemplo de composição do kit usa recursos editáveis do próprio arquivo.",
+    "Bibliotecas: 73 símbolos, 10 cores globais, 4 degradês e 9 estilos."
+  ],
+  "html": {
+    "regras": "<ul>\n<li><strong>Demonstração:</strong> a MaisNet é uma empresa fictícia e modelo do squad. Cidade, números e ofertas são exemplos.</li>\n<li>Kit v2 aprovado pelo designer em 25/11/2026.</li>\n<li>Grafia: MaisNet nos textos e MaisNET no logotipo.</li>\n<li>Velocidade antes do preço. Texto de CTA laranja sempre em noite.</li>\n<li>Netão e Lesmoide serão desenvolvidos na Etapa 4; este Hub ainda não contém mascotes aprovados.</li>\n<li>Personas detalhadas e novas campanhas pertencem às próximas etapas.</li>\n</ul>\n",
+    "essencia": "<p><strong>Empresa fictícia, criada como modelo do squad.</strong> Todos os dados de negócio são demonstrativos.</p>\n<ul>\n<li><strong>O que fazemos:</strong> internet fibra, Wi-Fi, apps de streaming, chip, fixo e câmeras para casas e negócios de Vale Claro.</li>\n<li><strong>Promessa:</strong> tudo da casa e do negócio num lugar só, com gente da cidade atendendo.</li>\n<li><strong>Diferencial do exemplo:</strong> suporte local das 7h às 22h todos os dias, 3 lojas, Wi-Fi 6 e Mesh bem instalados.</li>\n<li><strong>Assinatura:</strong> o + que soma: mais velocidade, mais apps, mais perto. No máximo um jogo com Mais por peça.</li>\n<li><strong>Personalidade:</strong> próxima, otimista e descomplicada. Nunca técnica demais, agressiva ou fria.</li>\n</ul>\n",
+    "publico": "<ul>\n<li>Famílias e pequenos negócios de cidade média. Público proposto no kit.</li>\n<li>Querem Wi-Fi em todos os cômodos, séries sem travar e atendimento próximo.</li>\n<li>Temem instalação demorada, mudanças de preço e suporte distante.</li>\n<li>Banco detalhado de personas: previsto para a etapa de campanha.</li>\n</ul>\n",
+    "voz": "<ul>\n<li><strong>Tom:</strong> conversa de vizinho que entende do assunto. Frases curtas, &quot;a gente&quot;, humor na medida.</li>\n<li><strong>Regras fixas:</strong> linguagem humana, <strong>nunca travessão</strong>, até 3 emojis por legenda, &quot;até X Mega&quot; em promessa e no legal, velocidade antes do preço.</li>\n<li><strong>Usamos:</strong> mais, perto, junto, sem complicação, casa toda, gente da cidade.</li>\n<li><strong>Evitamos:</strong> &quot;o melhor do Brasil&quot;, &quot;ilimitado&quot; sem explicar, urgência falsa, jargão sem tradução.</li>\n<li><strong>Boa (aprovada):</strong> &quot;Mais cuidado. Menos desculpa.&quot; · &quot;Mais velocidade, menos na conta.&quot;</li>\n<li><strong>Ruim:</strong> &quot;A MELHOR INTERNET DA REGIÃO!!! Últimas vagas!&quot; (superlativo sem prova e urgência falsa).</li>\n</ul>\n",
+    "logo": "<ul>\n<li>Positivo nos fundos claros; negativo em noite e azuis; branco e azul para uma cor.</li>\n<li>Proteção: largura da barra do + em volta de toda a marca.</li>\n<li>Mínimo: horizontal 120 px ou 25 mm; símbolo 32 px ou 7 mm.</li>\n<li>Não alterar cor, posição ou proporção; não contornar nem girar. Evitar fotos sem área calma.</li>\n<li>O + permanece laranja na marca colorida.</li>\n</ul>\n",
+    "cores": "<p><strong>Feed claro e escuro:</strong> escuro = noite, azul MaisNet ou azul sinal; claro = névoa, céu ou laranja claro (nunca branco chapado em toda a peça).</p>\n",
+    "tipografia": "<ul>\n<li><strong>Velocidade antes do preço:</strong> o número do Mega é o maior elemento da oferta; o preço vem depois, no bloco padrão (Por e R$ empilhados, centavos sobrescritos, /mês embaixo, um objeto de texto).</li>\n<li>Títulos com tracking negativo leve; caixa alta só em selo curto. Ponto final em título é permitido como pausa (&quot;Mais cuidado.&quot;).</li>\n</ul>\n",
+    "elementos": "<ul>\n<li><strong>+ da marca:</strong> recortado na borda, pequeno como marcador ou em padrão discreto. Na versão colorida, nunca azul.</li>\n<li><strong>Ondas:</strong> arcos concêntricos com pontas arredondadas.</li>\n<li><strong>Cards:</strong> brancos ou céu, cantos de 28 px em artes de 1080 px.</li>\n<li><strong>Pílulas:</strong> laranja com texto noite ou contorno branco.</li>\n<li><strong>CTA:</strong> pílula laranja, ícone de WhatsApp à esquerda e texto noite.</li>\n<li><strong>Apps:</strong> usar somente arquivos oficiais e apps incluídos na oferta.</li>\n<li><strong>Mascotes:</strong> Netão e Lesmoide previstos para a Etapa 4, ainda não produzidos.</li>\n</ul>\n",
+    "imagem": "<ul>\n<li>Pessoas brasileiras em cenas naturais de casa e trabalho, luz quente, sorriso e rosto descoberto.</li>\n<li>Recorte de luz azul ou laranja; queda para noite na área destinada ao texto.</li>\n<li>Negócios locais, atendimento próximo e técnico uniformizado.</li>\n<li>Evitar cabo e roteador genérico como protagonista, logos de terceiros em telas e mãos ou rostos deformados.</li>\n<li>Ao orientar uma imagem, descrever cena, enquadramento, luz, profundidade e espaço livre para o texto.</li>\n<li>Não apresentar pessoas geradas como funcionários ou clientes reais.</li>\n</ul>\n",
+    "layouts": "<p>Regras do lote: não repetir estrutura em peças seguidas; alternar claro e escuro quando o designer pedir; logo horizontal no rodapé, 220 px, margem de 70 px.</p>\n",
+    "ofertas": "<ul>\n<li>CTA: &quot;Chama no WhatsApp&quot; ou &quot;Assine pelo link da bio&quot;. Botão Meta: Enviar mensagem.</li>\n<li>Velocidade é o maior elemento; preço no bloco padrão com Por e R$ empilhados, centavos sobrescritos e /mês embaixo.</li>\n<li>Usar &quot;até X Mega&quot; nas promessas e no texto legal, preenchendo X conforme a oferta aprovada.</li>\n<li>Informar vencimento, fidelidade e viabilidade conforme o briefing.</li>\n<li>Sem urgência falsa nem números fora da ficha.</li>\n<li>Os valores nas imagens são demonstrativos. Conferir condições na fonte comercial antes de reutilizar.</li>\n</ul>\n",
+    "svas": "<ul>\n<li>MaisNet Play e MaisNet App integram a proposta residencial do exemplo.</li>\n<li>Apps parceiros: usar somente logos oficiais, incluídos no plano anunciado.</li>\n<li>Biblioteca disponível em Arquivos, com 13 ícones.</li>\n<li>Pôsteres e títulos de filmes ou séries exigem autorização específica; não recriar arte oficial por IA.</li>\n</ul>\n"
+  }
+}

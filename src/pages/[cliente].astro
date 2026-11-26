@@ -228,6 +228,10 @@ const proporcao = c.cores.filter((x) => x.pct > 0);
 
         <Secao id="imagem" titulo="Imagem e fotografia">
           <div class={prosa} set:html={c.html.imagem} />
+          {(c.imagens || []).length > 0 && <div class="mt-6 grid gap-4 sm:grid-cols-2">
+            {c.imagens.map((i) => <figure><img src={i.src} alt={i.legenda} loading="lazy" class="w-full rounded-2xl border border-areia" /><figcaption class="mt-2 text-xs text-ameixa/75">{i.legenda}</figcaption></figure>)}
+          </div>}
+          {(c.links || []).map((l) => <a href={l.href} target="_blank" rel="noopener" class="mt-6 block rounded-xl border border-areia bg-white p-4"><strong class="text-sm text-laranja">{l.titulo} ↗</strong><span class="mt-1 block text-xs text-ameixa">{l.descricao}</span></a>)}
         </Secao>
 
         <Secao id="layouts" titulo="Layouts" intro="Exemplos de cada estrutura. Use a linguagem, não os preços: as ofertas dessas peças podem estar antigas.">

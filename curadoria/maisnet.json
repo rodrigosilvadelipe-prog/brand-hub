@@ -1,0 +1,234 @@
+{
+  "capa": {
+    "logo": "marca/logotipo/svg/maisnet-horizontal-negativo.svg",
+    "gradiente": "fundo-noite"
+  },
+  "logos": [
+    {
+      "titulo": "Horizontal positivo",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "arquivo": "marca/logotipo/svg/maisnet-horizontal-positivo.svg"
+    },
+    {
+      "titulo": "Horizontal negativo",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "arquivo": "marca/logotipo/svg/maisnet-horizontal-negativo.svg"
+    },
+    {
+      "titulo": "Horizontal branco",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "arquivo": "marca/logotipo/svg/maisnet-horizontal-branco.svg"
+    },
+    {
+      "titulo": "Horizontal azul",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "arquivo": "marca/logotipo/svg/maisnet-horizontal-azul.svg"
+    },
+    {
+      "titulo": "Vertical positivo",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "arquivo": "marca/logotipo/svg/maisnet-vertical-positivo.svg"
+    },
+    {
+      "titulo": "Vertical negativo",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "arquivo": "marca/logotipo/svg/maisnet-vertical-negativo.svg"
+    },
+    {
+      "titulo": "Simbolo positivo",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "arquivo": "marca/logotipo/svg/maisnet-simbolo-positivo.svg"
+    },
+    {
+      "titulo": "Simbolo negativo",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "arquivo": "marca/logotipo/svg/maisnet-simbolo-negativo.svg"
+    },
+    {
+      "titulo": "Simbolo branco",
+      "quando": "Fundos escuros; preservar contraste.",
+      "fundo": "#0B1426",
+      "arquivo": "marca/logotipo/svg/maisnet-simbolo-branco.svg"
+    },
+    {
+      "titulo": "Simbolo azul",
+      "quando": "Fundos claros; preservar contraste.",
+      "fundo": "#F5F7FB",
+      "arquivo": "marca/logotipo/svg/maisnet-simbolo-azul.svg"
+    }
+  ],
+  "faca": [
+    "Dê protagonismo à velocidade; apresente o preço em seguida.",
+    "Use o logo oficial em curvas e preserve sua área de proteção.",
+    "Alterne fundos claros e escuros quando previsto no lote.",
+    "Escreva como quem conversa com um vizinho.",
+    "Reaproveite símbolos e estilos do kit aprovado."
+  ],
+  "evite": [
+    "Texto branco sobre laranja ou laranja sobre fundo claro.",
+    "Recolorir o + de azul na marca colorida.",
+    "Repetir a mesma estrutura em peças consecutivas.",
+    "Superlativos sem prova, urgência falsa ou travessão.",
+    "Tratar exemplos históricos como ofertas vigentes."
+  ],
+  "regras": [
+    "**Demonstração:** a MaisNet é uma empresa fictícia e modelo do squad. Cidade, números e ofertas são exemplos.",
+    "Kit v2 aprovado pelo designer em 25/11/2026.",
+    "Grafia: MaisNet nos textos e MaisNET no logotipo.",
+    "Velocidade antes do preço. Texto de CTA laranja sempre em noite.",
+    "Netão e Lesmoide serão desenvolvidos na Etapa 4; este Hub ainda não contém mascotes aprovados.",
+    "Personas detalhadas e novas campanhas pertencem às próximas etapas."
+  ],
+  "gosta": "Quebra de padrão, fundos com textura, luz e profundidade e ofertas muito legíveis. Peças simples de tipografia convivem com fotomontagens de destaque.",
+  "licoes": [
+    "Use as referências históricas para linguagem e estrutura; cores, logos e condições seguem o kit atual.",
+    "O exemplo de composição do kit usa recursos editáveis do próprio arquivo.",
+    "Bibliotecas: 73 símbolos, 10 cores globais, 4 degradês e 9 estilos."
+  ],
+  "layouts": {
+    "MN1": {
+      "origem": "marca/referencias/feed/03-proclamacao.png",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    "MN2": {
+      "origem": "marca/referencias/feed/02-wifi.png",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    "MN3": {
+      "origem": "marca/referencias/feed/04-consciencia-negra.png",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    "MN4": {
+      "origem": "marca/referencias/feed/01-novembro-azul.png",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    "MN5": {
+      "origem": "marca/referencias/feed/05-black-friday.png",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    },
+    "MN6": {
+      "origem": "marca/referencias/ads/maisnet-ads-combo-hbo-max-06b.png",
+      "alerta": "Referência histórica de estrutura. Aplicar logo, contraste e hierarquia do kit v2; datas e ofertas não são atuais."
+    }
+  },
+  "elementos": [
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/qa/previas/05.png",
+      "legenda": "Elementos-assinatura: +, ondas, cards, pílulas e apps. Valores apenas demonstrativos."
+    },
+    {
+      "origem": "marca/brand-kit/apresentacao/maisnet-exemplo-1080.png",
+      "legenda": "Exemplo editável MN5: velocidade antes do preço. Peça demonstrativa do kit v2."
+    }
+  ],
+  "planos": [
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/qa/previas/12.png",
+      "legenda": "Vertical em fundo escuro. Modelos de composição; valores fictícios, não ofertas vigentes."
+    },
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/qa/previas/13.png",
+      "legenda": "Horizontal em fundo escuro. Modelos de composição; valores fictícios, não ofertas vigentes."
+    },
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/qa/previas/14.png",
+      "legenda": "Vertical em fundo claro. Modelos de composição; valores fictícios, não ofertas vigentes."
+    },
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/qa/previas/15.png",
+      "legenda": "Horizontal em fundo claro. Modelos de composição; valores fictícios, não ofertas vigentes."
+    }
+  ],
+  "imagens": [
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/assets/ref/foto-hero.jpg",
+      "legenda": "Família em casa, luz quente. Referência visual do kit; não representa pessoa real da marca."
+    },
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/assets/ref/foto-amigos.jpg",
+      "legenda": "Amigos e entretenimento em casa. Referência visual do kit; não representa pessoa real da marca."
+    },
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/assets/ref/foto-empresa.jpg",
+      "legenda": "Ambiente empresarial e tecnologia. Referência visual do kit; não representa pessoa real da marca."
+    },
+    {
+      "origem": "regras-ia/marca/brand-kit-2026-11/producao/assets/ref/foto-loja.jpg",
+      "legenda": "Comércio local e gente da cidade. Referência visual do kit; não representa pessoa real da marca."
+    }
+  ],
+  "arquivos": [
+    {
+      "origem": "marca/brand-kit/apresentacao/maisnet-brand-kit-board.pdf",
+      "titulo": "Brand kit v2",
+      "descricao": "Board aprovado de identidade e aplicações."
+    },
+    {
+      "origem": "marca/brand-kit/editaveis/maisnet-brand-kit.vectorcraft",
+      "titulo": "Brand kit editável",
+      "descricao": "Arquivo nativo com pranchetas, símbolos, cores e estilos."
+    },
+    {
+      "origem": "marca/brand-kit/editaveis/bibliotecas/maisnet-simbolos.vectorcraft",
+      "titulo": "Biblioteca de símbolos",
+      "descricao": "73 símbolos reutilizáveis no VectorCraft."
+    },
+    {
+      "origem": "marca/brand-kit/editaveis/bibliotecas/maisnet-cores.ase",
+      "titulo": "Paleta ASE",
+      "descricao": "Cores para aplicativos compatíveis com ASE."
+    },
+    {
+      "origem": "marca/brand-kit/editaveis/bibliotecas/maisnet-cores.vcswatches",
+      "titulo": "Cores e degradês",
+      "descricao": "Amostras nativas do VectorCraft."
+    },
+    {
+      "origem": "marca/brand-kit/editaveis/bibliotecas/maisnet-estilos.vcstyles",
+      "titulo": "Estilos de texto",
+      "descricao": "Nove estilos para preservar a hierarquia."
+    },
+    {
+      "origem": "marca/brand-kit/apresentacao/maisnet-exemplo-1080.png",
+      "titulo": "Exemplo de composição",
+      "descricao": "Prévia do MN5, com valores fictícios."
+    },
+    {
+      "origem": "curadoria/maisnet/maisnet-logos-png.zip",
+      "titulo": "Logos em PNG",
+      "descricao": "10 versões oficiais com transparência."
+    },
+    {
+      "origem": "curadoria/maisnet/maisnet-apps.zip",
+      "titulo": "Ícones dos apps",
+      "descricao": "Arquivos existentes dos parceiros; uso conforme a oferta."
+    }
+  ],
+  "links": [
+    {
+      "titulo": "Site de referência da MaisNet",
+      "descricao": "Exemplo fictício aprovado: direção de fotografia, cores e linguagem.",
+      "href": "https://maisnet-site-exemplo.pages.dev"
+    }
+  ],
+  "secoes": {
+    "2": "- Famílias e pequenos negócios de cidade média. Público proposto no kit.\n- Querem Wi-Fi em todos os cômodos, séries sem travar e atendimento próximo.\n- Temem instalação demorada, mudanças de preço e suporte distante.\n- Banco detalhado de personas: previsto para a etapa de campanha.",
+    "4": "- Positivo nos fundos claros; negativo em noite e azuis; branco e azul para uma cor.\n- Proteção: largura da barra do + em volta de toda a marca.\n- Mínimo: horizontal 120 px ou 25 mm; símbolo 32 px ou 7 mm.\n- Não alterar cor, posição ou proporção; não contornar nem girar. Evitar fotos sem área calma.\n- O + permanece laranja na marca colorida.",
+    "7": "- **+ da marca:** recortado na borda, pequeno como marcador ou em padrão discreto. Na versão colorida, nunca azul.\n- **Ondas:** arcos concêntricos com pontas arredondadas.\n- **Cards:** brancos ou céu, cantos de 28 px em artes de 1080 px.\n- **Pílulas:** laranja com texto noite ou contorno branco.\n- **CTA:** pílula laranja, ícone de WhatsApp à esquerda e texto noite.\n- **Apps:** usar somente arquivos oficiais e apps incluídos na oferta.\n- **Mascotes:** Netão e Lesmoide previstos para a Etapa 4, ainda não produzidos.",
+    "10": "- CTA: \"Chama no WhatsApp\" ou \"Assine pelo link da bio\". Botão Meta: Enviar mensagem.\n- Velocidade é o maior elemento; preço no bloco padrão com Por e R$ empilhados, centavos sobrescritos e /mês embaixo.\n- Usar \"até X Mega\" nas promessas e no texto legal, preenchendo X conforme a oferta aprovada.\n- Informar vencimento, fidelidade e viabilidade conforme o briefing.\n- Sem urgência falsa nem números fora da ficha.\n- Os valores nas imagens são demonstrativos. Conferir condições na fonte comercial antes de reutilizar.",
+    "11": "- MaisNet Play e MaisNet App integram a proposta residencial do exemplo.\n- Apps parceiros: usar somente logos oficiais, incluídos no plano anunciado.\n- Biblioteca disponível em Arquivos, com 13 ícones.\n- Pôsteres e títulos de filmes ou séries exigem autorização específica; não recriar arte oficial por IA.",
+    "1": "**Empresa fictícia, criada como modelo do squad.** Todos os dados de negócio são demonstrativos.\n\n- **O que fazemos:** internet fibra, Wi-Fi, apps de streaming, chip, fixo e câmeras para casas e negócios de Vale Claro.\n- **Promessa:** tudo da casa e do negócio num lugar só, com gente da cidade atendendo.\n- **Diferencial do exemplo:** suporte local das 7h às 22h todos os dias, 3 lojas, Wi-Fi 6 e Mesh bem instalados.\n- **Assinatura:** o + que soma: mais velocidade, mais apps, mais perto. No máximo um jogo com Mais por peça.\n- **Personalidade:** próxima, otimista e descomplicada. Nunca técnica demais, agressiva ou fria.",
+    "8": "- Pessoas brasileiras em cenas naturais de casa e trabalho, luz quente, sorriso e rosto descoberto.\n- Recorte de luz azul ou laranja; queda para noite na área destinada ao texto.\n- Negócios locais, atendimento próximo e técnico uniformizado.\n- Evitar cabo e roteador genérico como protagonista, logos de terceiros em telas e mãos ou rostos deformados.\n- Ao orientar uma imagem, descrever cena, enquadramento, luz, profundidade e espaço livre para o texto.\n- Não apresentar pessoas geradas como funcionários ou clientes reais."
+  },
+  "proporcoes": {
+    "ceu": 20
+  }
+}

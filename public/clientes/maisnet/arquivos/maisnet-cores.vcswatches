@@ -1,0 +1,306 @@
+{
+  "format": "vcswatches",
+  "version": 1,
+  "name": "MaisNet / Cores",
+  "swatches": [
+    {
+      "name": "MN / fundo-noite",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.043137256,
+                "g": 0.078431375,
+                "b": 0.14901961
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / noite"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.039215688,
+                "g": 0.18039216,
+                "b": 0.43137255
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / azul-maisnet"
+            }
+          ]
+        },
+        "angle": -90.0
+      },
+      "global": false,
+      "spot": false
+    },
+    {
+      "name": "MN / fundo-sinal",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.039215688,
+                "g": 0.18039216,
+                "b": 0.43137255
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / azul-maisnet"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.12156863,
+                "g": 0.43529412,
+                "b": 0.92156863
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / azul-sinal"
+            }
+          ]
+        },
+        "angle": -45.0
+      },
+      "global": false,
+      "spot": false
+    },
+    {
+      "name": "MN / fundo-ceu",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.9607843,
+                "g": 0.96862745,
+                "b": 0.9843137
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / nevoa"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.8117647,
+                "g": 0.8784314,
+                "b": 1.0
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / ceu"
+            }
+          ]
+        },
+        "angle": -90.0
+      },
+      "global": false,
+      "spot": false
+    },
+    {
+      "name": "MN / fundo-por-do-sol",
+      "paint": {
+        "type": "gradient",
+        "gradient": {
+          "kind": "Linear",
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.9019608,
+                "b": 0.8392157
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / laranja-claro"
+            },
+            {
+              "offset": 1.0,
+              "color": {
+                "model": "rgb",
+                "r": 0.9607843,
+                "g": 0.96862745,
+                "b": 0.9843137
+              },
+              "opacity": 1.0,
+              "midpoint": 0.5,
+              "swatch": "MN / nevoa"
+            }
+          ]
+        },
+        "angle": -90.0
+      },
+      "global": false,
+      "spot": false
+    }
+  ],
+  "groups": [
+    {
+      "name": "MN / Cores",
+      "swatches": [
+        {
+          "name": "MN / azul-maisnet",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.039215688,
+              "g": 0.18039216,
+              "b": 0.43137255
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / azul-sinal",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.12156863,
+              "g": 0.43529412,
+              "b": 0.92156863
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / laranja-maisnet",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 1.0,
+              "g": 0.41960785,
+              "b": 0.101960786
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / noite",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.043137256,
+              "g": 0.078431375,
+              "b": 0.14901961
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / ceu",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.8117647,
+              "g": 0.8784314,
+              "b": 1.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / onda-clara",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.5529412,
+              "g": 0.72156864,
+              "b": 1.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / nevoa",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.9607843,
+              "g": 0.96862745,
+              "b": 0.9843137
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / laranja-claro",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 1.0,
+              "g": 0.9019608,
+              "b": 0.8392157
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / branco",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0
+            }
+          },
+          "global": true,
+          "spot": false
+        },
+        {
+          "name": "MN / grafite",
+          "paint": {
+            "type": "solid",
+            "color": {
+              "model": "rgb",
+              "r": 0.2784314,
+              "g": 0.3254902,
+              "b": 0.41960785
+            }
+          },
+          "global": true,
+          "spot": false
+        }
+      ]
+    }
+  ]
+}

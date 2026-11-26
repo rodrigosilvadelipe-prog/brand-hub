@@ -64,6 +64,8 @@ const regrasKit = /^## Regras que valem para tudo\n([\s\S]*?)(?=^## )/m.exec(kit
 const regrasGerais = [regrasKit.trim(), ...(cur.regras || []).map((r) => `- ${r}`)].filter(Boolean).join('\n');
 for (const m of kit.matchAll(/^## (\d+)\. .*\n([\s\S]*?)(?=^## \d+\. |(?![\s\S]))/gm)) secoes[+m[1]] = m[2];
 
+Object.assign(secoes, cur.secoes || {});
+
 const tabela = (md) => md.split('\n').filter((l) => l.startsWith('|') && !/^\|[\s:|-]+\|$/.test(l))
   .slice(1).map((l) => l.split('|').slice(1, -1).map((c) => c.trim()));
 const semTabela = (md) => md.split('\n').filter((l) => !l.startsWith('|') && !/^(- )?\*\*(Fontes e famílias|Combinações de texto|Aprovad[oa]s?|Proibid[oa]s?)/.test(l)).join('\n');
@@ -94,7 +96,7 @@ const cores = nomesCor.map((nome) => {
   const l = linhasCor[nome];
   const prop = l?.prop || '';
   const pct = l?.pctOk ? /^(\d+)%/.exec(prop) : null;
-  return { nome: rotuloCor(nome), hex: t.hex.toUpperCase(), rgb: rgb(t.hex), papel: l?.papel || t.papel, proporcao: prop, pct: pct ? +pct[1] : 0, cmyk: t.cmyk?.join(' ') || null, pantone: t.pantone || null };
+  return { nome: rotuloCor(nome), hex: t.hex.toUpperCase(), rgb: rgb(t.hex), papel: l?.papel || t.papel, proporcao: prop, pct: cur.proporcoes?.[nome] ?? (pct ? +pct[1] : 0), cmyk: t.cmyk?.join(' ') || null, pantone: t.pantone || null };
 });
 const hexDe = (n) => tokens.cores[n]?.hex;
 const chaveDeHex = (h) => chavesCor.find((n) => tokens.cores[n].hex.toLowerCase() === h.toLowerCase());
@@ -250,6 +252,8 @@ const saida = {
   arquivos,
   elementos: await lista(cur.elementos, 1100),
   planos: await lista(cur.planos, 1100),
+  imagens: await lista(cur.imagens, 1100),
+  links: cur.links || [],
   gosta,
   naoGosta,
   licoes,
