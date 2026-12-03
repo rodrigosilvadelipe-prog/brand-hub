@@ -1,0 +1,52 @@
+{
+  "versao": "1.0",
+  "data": "2026-12-03",
+  "fontes": [
+    "C:/Users/Delipe/Documents/DELIPE/Assets/Apps-Logos/SVAs-APPS-Defaut",
+    "C:/Users/Delipe/Documents/DELIPE/Assets/Apps-Logos"
+  ],
+  "regra_de_uso": "Logo oficial, sem recolorir, sem distorcer, sem recriar. Ícone de app (quadrado) para apps e cards; logotipo para textos e linhas finas de serviço.",
+  "grupos": [
+    {"id": "streamings", "nome": "Streamings"},
+    {"id": "canais", "nome": "Canais pagos e esportes"},
+    {"id": "plataformas", "nome": "Plataformas do ISP"}
+  ],
+  "svas": [
+    {"slug": "hbo-max", "nome": "HBO Max", "grupo": "streamings", "icone": {"escuro": "HBO Dark.png", "claro": "HBO Light.png"}, "logotipo": "HBO_Max_(2025).svg"},
+    {"slug": "globoplay", "nome": "Globoplay", "grupo": "streamings", "icone": {"escuro": "GloboPlay Dark.png", "claro": "GloboPlay Light.png"}, "logotipo": "Globoplay_logo.svg"},
+    {"slug": "disney-plus", "nome": "Disney+", "grupo": "streamings", "icone": {"escuro": "Disney + Dark.png", "claro": "Disney + Light.png"}, "logotipo": "disney-plus-logo.svg"},
+    {"slug": "prime-video", "nome": "Prime Video", "grupo": "streamings", "icone": {"escuro": "Prime Dark.png", "claro": "Prime Light.png"}, "logotipo": "Amazon_Prime_Video_logo.svg"},
+    {"slug": "paramount-plus", "nome": "Paramount+", "grupo": "streamings", "icone": {"escuro": "Paramount Dark.png", "claro": "Paramount Light.png"}, "logotipo": "Paramount+_logo.svg"},
+    {"slug": "apple-tv", "nome": "Apple TV", "grupo": "streamings", "icone": {"escuro": "Apple TV Dark.png", "claro": "Apple TV Light.png"}, "logotipo": "AppleTV.png"},
+    {"slug": "looke", "nome": "Looke", "grupo": "streamings", "icone": {"escuro": "Looke Dark.png", "claro": "Looke Light.png"}, "logotipo": "Looke_logo.svg.webp"},
+    {"slug": "deezer", "nome": "Deezer", "grupo": "streamings", "icone": {"escuro": "Deezer Dark.png", "claro": "Deezer Light.png"}, "logotipo": "Deezer_logo,_2023.svg"},
+    {"slug": "pluto-tv", "nome": "Pluto TV", "grupo": "streamings", "icone": {"escuro": "Pluto TV Dark.png", "claro": "Pluto TV Light.png"}, "logotipo": "Pluto_TV_logo_2024.svg.webp"},
+    {"slug": "playkids", "nome": "PlayKids", "grupo": "streamings", "icone": {"escuro": "Playkids Dark.png", "claro": "Playkids Light.png"}, "logotipo": "playkids-logo.svg"},
+    {"slug": "nickelodeon", "nome": "Nickelodeon", "grupo": "streamings", "icone": {"escuro": "Nickelodeon Dark.png", "claro": "Nickelodeon Light.png"}, "logotipo": "Nickelodeon_2023_logo.svg"},
+    {"slug": "watch", "nome": "Watch", "grupo": "streamings", "icone": {"escuro": "Watch Dark.png", "claro": "Watch Light.png"}, "logotipo": null},
+    {"slug": "discovery", "nome": "Discovery+", "grupo": "streamings", "icone": {"escuro": "Discovery Dark.png", "claro": "Discovery Light.png"}, "logotipo": "DISCOVERYPLUS-OFICIAL/dplus-horizontal-preto-RGB.png", "alerta": "Logotipo oficial do brand.discoveryplus.com (horizontal preto, versão digital). Os ícones de app vieram da pasta de SVAs: confirmar se são do Discovery+."},
+    {"slug": "premiere", "nome": "Premiere", "grupo": "canais", "icone": {"escuro": "Premiere Dark.png", "claro": "Premiere Light.png"}, "logotipo": "Logotipo_do_Premiere_(2017).svg"},
+    {"slug": "telecine", "nome": "Telecine", "grupo": "canais", "icone": {"escuro": "Telecine Dark.png", "claro": "Telecine Light.png"}, "logotipo": "telecine-logo.svg"},
+    {"slug": "sportv", "nome": "SporTV", "grupo": "canais", "icone": {"escuro": "Sportv Dark.png", "claro": "Sportv Light.png"}, "logotipo": "sportv-logo.svg"},
+    {"slug": "espn", "nome": "ESPN", "grupo": "canais", "icone": {"escuro": "ESPN Dark.png", "claro": "ESPN Light.png"}, "logotipo": null},
+    {"slug": "combate", "nome": "Combate", "grupo": "canais", "icone": {"escuro": "Combate Dark.png", "claro": "Combate Light.png"}, "logotipo": "Canal-combate-logo.png"},
+    {"slug": "sky-plus", "nome": "Sky+", "grupo": "canais", "icone": {"escuro": "Sky + Dark.png", "claro": "Sky + Light.png"}, "logotipo": "sky+-cmyk-versão-positiva.png"},
+    {"slug": "sat-tv", "nome": "SAT TV", "grupo": "canais", "icone": {"escuro": "SAT TV Dark.png", "claro": "SAT TV Light.png"}, "logotipo": "sat_tv_novo.png"},
+    {"slug": "nba", "nome": "NBA League Pass", "grupo": "canais", "icone": null, "logotipo": "NBA/NBA_id-njA-Hob_1.png"},
+    {"slug": "f1-tv", "nome": "F1 TV", "grupo": "canais", "icone": null, "logotipo": "F1.svg"},
+    {"slug": "playhub", "nome": "PlayHub", "grupo": "plataformas", "icone": {"unico": "Playhub.png"}, "logotipo": null},
+    {"slug": "ubook", "nome": "Ubook", "grupo": "plataformas", "icone": {"escuro": "Ubook-Dark.png"}, "logotipo": null, "alerta": "Nome no arquivo é Ubook Plus; o briefing da Globofiber cita Ubook Go. Confirmar a versão antes de usar."}
+  ],
+  "excluidos": [
+    {"arquivo": "Velox Fiber TV Dark.png / Light.png", "motivo": "marca de provedor (cliente), não SVA"},
+    {"arquivo": "Disney-App-PlayHub.png", "motivo": "duplicado de Disney+ com marca PlayHub; origem não confirmada"},
+    {"arquivo": "Band, Record, SBT, TV Globo", "motivo": "TV aberta, não é SVA"},
+    {"arquivo": "Cartoon_Network_2010_logo.svg.webp", "motivo": "logotipo antigo (2010); mantido só o ícone de Cartoon"},
+    {"arquivo": "Discovery_Kids_LA_2021_wordmark.png", "motivo": "é o Discovery Kids, não o Discovery do ícone; não usar como logotipo do Discovery"},
+    {"arquivo": "ESPN-logo.png", "motivo": "fundo e proporção não limpos; usar só o ícone"},
+    {"arquivo": "streaming-by-watch-logo.eps", "motivo": "formato EPS fora do fluxo; usar o ícone do Watch"},
+    {"arquivo": "Google_Play_2022_logo.svg, download-on-the-app-store, Google_2026_logo", "motivo": "logos de loja de apps, não SVA"},
+    {"arquivo": "PLAYHUB/ÍCONES_APLICATIVOS.pdf", "motivo": "PDF de vários ícones; revisar à parte"},
+    {"arquivo": "Amazon_Prime_Video_logo.svg (duplicado .webp), Disney_Plus_logo.svg.webp, disney-plus-logo duplicados, paramount-seeklogo.png, looke.png, novo-logo-deezer-sem-fundo.png, playkids-logo.png, Logotipo_da_Rede_Record.png, TV_Globo_logo", "motivo": "versões duplicadas; ficou a de melhor qualidade por marca"}
+  ]
+}

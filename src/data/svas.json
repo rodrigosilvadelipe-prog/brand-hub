@@ -1,0 +1,335 @@
+{
+ "grupos": [
+  {
+   "id": "streamings",
+   "nome": "Streamings"
+  },
+  {
+   "id": "canais",
+   "nome": "Canais pagos e esportes"
+  },
+  {
+   "id": "plataformas",
+   "nome": "Plataformas do ISP"
+  }
+ ],
+ "regra_de_uso": "Logo oficial, sem recolorir, sem distorcer, sem recriar. Ícone de app (quadrado) para apps e cards; logotipo para textos e linhas finas de serviço.",
+ "svas": [
+  {
+   "slug": "hbo-max",
+   "nome": "HBO Max",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/hbo-max/icone-escuro.png",
+    "claro": "/svas/hbo-max/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/hbo-max/logotipo.svg"
+   }
+  },
+  {
+   "slug": "globoplay",
+   "nome": "Globoplay",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/globoplay/icone-escuro.png",
+    "claro": "/svas/globoplay/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/globoplay/logotipo.svg"
+   }
+  },
+  {
+   "slug": "disney-plus",
+   "nome": "Disney+",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/disney-plus/icone-escuro.png",
+    "claro": "/svas/disney-plus/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/disney-plus/logotipo.svg"
+   }
+  },
+  {
+   "slug": "prime-video",
+   "nome": "Prime Video",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/prime-video/icone-escuro.png",
+    "claro": "/svas/prime-video/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/prime-video/logotipo.svg"
+   }
+  },
+  {
+   "slug": "paramount-plus",
+   "nome": "Paramount+",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/paramount-plus/icone-escuro.png",
+    "claro": "/svas/paramount-plus/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/paramount-plus/logotipo.svg"
+   }
+  },
+  {
+   "slug": "apple-tv",
+   "nome": "Apple TV",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/apple-tv/icone-escuro.png",
+    "claro": "/svas/apple-tv/icone-claro.png"
+   },
+   "logotipo": {
+    "png": "/svas/apple-tv/logotipo.png"
+   }
+  },
+  {
+   "slug": "looke",
+   "nome": "Looke",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/looke/icone-escuro.png",
+    "claro": "/svas/looke/icone-claro.png"
+   },
+   "logotipo": {
+    "png": "/svas/looke/logotipo.png"
+   }
+  },
+  {
+   "slug": "deezer",
+   "nome": "Deezer",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/deezer/icone-escuro.png",
+    "claro": "/svas/deezer/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/deezer/logotipo.svg"
+   }
+  },
+  {
+   "slug": "pluto-tv",
+   "nome": "Pluto TV",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/pluto-tv/icone-escuro.png",
+    "claro": "/svas/pluto-tv/icone-claro.png"
+   },
+   "logotipo": {
+    "png": "/svas/pluto-tv/logotipo.png"
+   }
+  },
+  {
+   "slug": "playkids",
+   "nome": "PlayKids",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/playkids/icone-escuro.png",
+    "claro": "/svas/playkids/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/playkids/logotipo.svg"
+   }
+  },
+  {
+   "slug": "nickelodeon",
+   "nome": "Nickelodeon",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/nickelodeon/icone-escuro.png",
+    "claro": "/svas/nickelodeon/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/nickelodeon/logotipo.svg"
+   }
+  },
+  {
+   "slug": "watch",
+   "nome": "Watch",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/watch/icone-escuro.png",
+    "claro": "/svas/watch/icone-claro.png"
+   },
+   "logotipo": {}
+  },
+  {
+   "slug": "discovery",
+   "nome": "Discovery+",
+   "grupo": "streamings",
+   "icones": {
+    "escuro": "/svas/discovery/icone-escuro.png",
+    "claro": "/svas/discovery/icone-claro.png"
+   },
+   "logotipo": {
+    "png": "/svas/discovery/logotipo.png"
+   },
+   "alerta": "Logotipo oficial do brand.discoveryplus.com (horizontal preto, versão digital). Os ícones de app vieram da pasta de SVAs: confirmar se são do Discovery+."
+  },
+  {
+   "slug": "premiere",
+   "nome": "Premiere",
+   "grupo": "canais",
+   "icones": {
+    "escuro": "/svas/premiere/icone-escuro.png",
+    "claro": "/svas/premiere/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/premiere/logotipo.svg"
+   }
+  },
+  {
+   "slug": "telecine",
+   "nome": "Telecine",
+   "grupo": "canais",
+   "icones": {
+    "escuro": "/svas/telecine/icone-escuro.png",
+    "claro": "/svas/telecine/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/telecine/logotipo.svg"
+   }
+  },
+  {
+   "slug": "sportv",
+   "nome": "SporTV",
+   "grupo": "canais",
+   "icones": {
+    "escuro": "/svas/sportv/icone-escuro.png",
+    "claro": "/svas/sportv/icone-claro.png"
+   },
+   "logotipo": {
+    "svg": "/svas/sportv/logotipo.svg"
+   }
+  },
+  {
+   "slug": "espn",
+   "nome": "ESPN",
+   "grupo": "canais",
+   "icones": {
+    "escuro": "/svas/espn/icone-escuro.png",
+    "claro": "/svas/espn/icone-claro.png"
+   },
+   "logotipo": {}
+  },
+  {
+   "slug": "combate",
+   "nome": "Combate",
+   "grupo": "canais",
+   "icones": {
+    "escuro": "/svas/combate/icone-escuro.png",
+    "claro": "/svas/combate/icone-claro.png"
+   },
+   "logotipo": {
+    "png": "/svas/combate/logotipo.png"
+   }
+  },
+  {
+   "slug": "sky-plus",
+   "nome": "Sky+",
+   "grupo": "canais",
+   "icones": {
+    "escuro": "/svas/sky-plus/icone-escuro.png",
+    "claro": "/svas/sky-plus/icone-claro.png"
+   },
+   "logotipo": {
+    "png": "/svas/sky-plus/logotipo.png"
+   }
+  },
+  {
+   "slug": "sat-tv",
+   "nome": "SAT TV",
+   "grupo": "canais",
+   "icones": {
+    "escuro": "/svas/sat-tv/icone-escuro.png",
+    "claro": "/svas/sat-tv/icone-claro.png"
+   },
+   "logotipo": {
+    "png": "/svas/sat-tv/logotipo.png"
+   }
+  },
+  {
+   "slug": "nba",
+   "nome": "NBA League Pass",
+   "grupo": "canais",
+   "icones": {},
+   "logotipo": {
+    "png": "/svas/nba/logotipo.png"
+   }
+  },
+  {
+   "slug": "f1-tv",
+   "nome": "F1 TV",
+   "grupo": "canais",
+   "icones": {},
+   "logotipo": {
+    "svg": "/svas/f1-tv/logotipo.svg"
+   }
+  },
+  {
+   "slug": "playhub",
+   "nome": "PlayHub",
+   "grupo": "plataformas",
+   "icones": {
+    "unico": "/svas/playhub/icone.png"
+   },
+   "logotipo": {}
+  },
+  {
+   "slug": "ubook",
+   "nome": "Ubook",
+   "grupo": "plataformas",
+   "icones": {
+    "escuro": "/svas/ubook/icone-escuro.png"
+   },
+   "logotipo": {},
+   "alerta": "Nome no arquivo é Ubook Plus; o briefing da Globofiber cita Ubook Go. Confirmar a versão antes de usar."
+  }
+ ],
+ "excluidos": [
+  {
+   "arquivo": "Velox Fiber TV Dark.png / Light.png",
+   "motivo": "marca de provedor (cliente), não SVA"
+  },
+  {
+   "arquivo": "Disney-App-PlayHub.png",
+   "motivo": "duplicado de Disney+ com marca PlayHub; origem não confirmada"
+  },
+  {
+   "arquivo": "Band, Record, SBT, TV Globo",
+   "motivo": "TV aberta, não é SVA"
+  },
+  {
+   "arquivo": "Cartoon_Network_2010_logo.svg.webp",
+   "motivo": "logotipo antigo (2010); mantido só o ícone de Cartoon"
+  },
+  {
+   "arquivo": "Discovery_Kids_LA_2021_wordmark.png",
+   "motivo": "é o Discovery Kids, não o Discovery do ícone; não usar como logotipo do Discovery"
+  },
+  {
+   "arquivo": "ESPN-logo.png",
+   "motivo": "fundo e proporção não limpos; usar só o ícone"
+  },
+  {
+   "arquivo": "streaming-by-watch-logo.eps",
+   "motivo": "formato EPS fora do fluxo; usar o ícone do Watch"
+  },
+  {
+   "arquivo": "Google_Play_2022_logo.svg, download-on-the-app-store, Google_2026_logo",
+   "motivo": "logos de loja de apps, não SVA"
+  },
+  {
+   "arquivo": "PLAYHUB/ÍCONES_APLICATIVOS.pdf",
+   "motivo": "PDF de vários ícones; revisar à parte"
+  },
+  {
+   "arquivo": "Amazon_Prime_Video_logo.svg (duplicado .webp), Disney_Plus_logo.svg.webp, disney-plus-logo duplicados, paramount-seeklogo.png, looke.png, novo-logo-deezer-sem-fundo.png, playkids-logo.png, Logotipo_da_Rede_Record.png, TV_Globo_logo",
+   "motivo": "versões duplicadas; ficou a de melhor qualidade por marca"
+  }
+ ]
+}
