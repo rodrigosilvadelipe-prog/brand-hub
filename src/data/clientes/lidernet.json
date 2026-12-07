@@ -1,0 +1,446 @@
+{
+  "slug": "lidernet",
+  "nome": "LIDERNET TELECOM",
+  "sigla": "LDN",
+  "status": "aprovado",
+  "atualizado": "2026-12-07",
+  "fundo": "linear-gradient(90deg, #004296 0%, #002A6B 100%)",
+  "capa": {
+    "logo": "/clientes/lidernet/logo/Lidernet-Logotipo-Negativo.svg",
+    "slogan": null
+  },
+  "faca": [
+    "Verde (#00B323) e azul (#004296) da paleta Lidernet (sem confundir o azul com o da Velox)",
+    "Comunicação simples e direta para o público classe C do interior do Mato Grosso",
+    "Sempre citar o combo pelo nome (Start Promocional, Família, Top, Saúde)",
+    "Destacar benefícios reais (novelas, séries, 4K, instalação grátis, suporte local)",
+    "Assinatura Lidernet limpa no topo ou rodapé, sem competir com streamings parceiros"
+  ],
+  "evite": [
+    "Usar a palavra 'internet' nas peças",
+    "Divulgar velocidade solta ou preço sem autorização do cliente",
+    "Falar que consulta SPC/Serasa ou divulgar Indique e Ganhe",
+    "Usar amarelo ou vermelho nas peças padrão (salvo exceção autorizada)",
+    "Capa de série, foto de ator, cena de novela/filme ou travessão (hifen longo ou meia-risca)"
+  ],
+  "logos": [
+    {
+      "titulo": "Positivo",
+      "quando": "Fundo claro ou branco",
+      "fundo": "#F0F4F8",
+      "src": "/clientes/lidernet/logo/Lidernet-Logotipo-Positivo.svg"
+    },
+    {
+      "titulo": "Negativo",
+      "quando": "Fundo escuro",
+      "fundo": "#002A6B",
+      "src": "/clientes/lidernet/logo/Lidernet-Logotipo-Negativo.svg"
+    },
+    {
+      "titulo": "Monocromático Branco",
+      "quando": "Fundo azul da marca ou foto colorida",
+      "fundo": "#004296",
+      "src": "/clientes/lidernet/logo/Lidernet-Logotipo-Monocromatico-Branco.svg"
+    },
+    {
+      "titulo": "Monocromático Preto",
+      "quando": "Peças em preto e branco",
+      "fundo": "#FFFFFF",
+      "src": "/clientes/lidernet/logo/Lidernet-Logotipo-Monocromatico-Preto.svg"
+    },
+    {
+      "titulo": "Ícone Positivo",
+      "quando": "Aplicações reduzidas e avatares",
+      "fundo": "#F0F4F8",
+      "src": "/clientes/lidernet/logo/Lidernet-Icone-Positivo.svg"
+    },
+    {
+      "titulo": "Ícone Monocromático Branco",
+      "quando": "Selos e fundos escuros",
+      "fundo": "#004296",
+      "src": "/clientes/lidernet/logo/Lidernet-Icone-Monocromatico-Branco.svg"
+    }
+  ],
+  "cores": [
+    {
+      "nome": "azul-lidernet",
+      "hex": "#004296",
+      "rgb": "0 66 150",
+      "papel": "Cor principal do logotipo e identidade",
+      "proporcao": "40%",
+      "pct": 40,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "verde-lidernet",
+      "hex": "#00B323",
+      "rgb": "0 179 35",
+      "papel": "Cor secundária do logotipo e destaques",
+      "proporcao": "20%",
+      "pct": 20,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "azul-site",
+      "hex": "#003B95",
+      "rgb": "0 59 149",
+      "papel": "Azul de aplicação e fundos",
+      "proporcao": "15%",
+      "pct": 15,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "azul-escuro",
+      "hex": "#002A6B",
+      "rgb": "0 42 107",
+      "papel": "Fundos escuros e degradês",
+      "proporcao": "10%",
+      "pct": 10,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "verde-site",
+      "hex": "#66CC00",
+      "rgb": "102 204 0",
+      "papel": "Verde vibrante de CTA",
+      "proporcao": "5%",
+      "pct": 5,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "fundo-claro",
+      "hex": "#F0F4F8",
+      "rgb": "240 244 248",
+      "papel": "Fundo neutro claro",
+      "proporcao": "5%",
+      "pct": 5,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "neutro-escuro",
+      "hex": "#1A1A1A",
+      "rgb": "26 26 26",
+      "papel": "Texto sobre fundo claro",
+      "proporcao": "3%",
+      "pct": 3,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "branco",
+      "hex": "#FFFFFF",
+      "rgb": "255 255 255",
+      "papel": "Textos sobre escuro e negativa",
+      "proporcao": "2%",
+      "pct": 2,
+      "cmyk": null,
+      "pantone": null
+    }
+  ],
+  "gradientes": [
+    {
+      "nome": "degrade-azul",
+      "css": "linear-gradient(90deg, #004296 0%, #002A6B 100%)",
+      "direcao": "vertical topo para base"
+    },
+    {
+      "nome": "degrade-marca",
+      "css": "linear-gradient(135deg, #004296 0%, #00B323 100%)",
+      "direcao": "diagonal azul para verde"
+    }
+  ],
+  "contraste": {
+    "ok": [
+      {
+        "texto": "branco sobre azul-lidernet (#004296)",
+        "razao": null,
+        "fg": "#FFFFFF",
+        "bg": "#004296"
+      },
+      {
+        "texto": "branco sobre azul-escuro (#002A6B)",
+        "razao": null,
+        "fg": "#FFFFFF",
+        "bg": "#002A6B"
+      },
+      {
+        "texto": "azul-lidernet (#004296) sobre fundo-claro (#F0F4F8)",
+        "razao": null,
+        "fg": "#004296",
+        "bg": "#F0F4F8"
+      },
+      {
+        "texto": "neutro-escuro (#1A1A1A) sobre branco (#FFFFFF)",
+        "razao": null,
+        "fg": "#1A1A1A",
+        "bg": "#FFFFFF"
+      }
+    ],
+    "nao": [
+      {
+        "texto": "azul-lidernet (#004296) sobre azul-escuro (#002A6B)",
+        "razao": null,
+        "fg": "#004296",
+        "bg": "#002A6B"
+      },
+      {
+        "texto": "amarelo ou vermelho nas peças institucionais/orgânicas padrão (salvo exceção autorizada como ADS Globoplay)"
+      }
+    ]
+  },
+  "familias": [
+    {
+      "nome": "Montserrat",
+      "css": "Montserrat",
+      "uso": "Títulos de planos no site e textos em ads.psd (principal no VectorCraft)",
+      "pesos": "400-900",
+      "onde": "marca/fontes/Montserrat/ e C:\\Windows\\Fonts",
+      "link": null,
+      "disponivel": false
+    },
+    {
+      "nome": "Gilmer",
+      "css": "Gilmer",
+      "uso": "Títulos em ads.psd",
+      "pesos": "[confirmar]",
+      "onde": "<span class=\"ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium whitespace-nowrap text-amber-800\">confirmar</span> (não instalada localmente)",
+      "link": null,
+      "disponivel": false
+    },
+    {
+      "nome": "Carbona",
+      "css": "Carbona",
+      "uso": "Apoio em ads.psd",
+      "pesos": "[confirmar]",
+      "onde": "<span class=\"ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium whitespace-nowrap text-amber-800\">confirmar</span> (não instalada localmente)",
+      "link": null,
+      "disponivel": false
+    },
+    {
+      "nome": "Outfit",
+      "css": "Outfit",
+      "uso": "Títulos h1-h6 no site oficial",
+      "pesos": "500, 700, 800",
+      "onde": "Google Fonts",
+      "link": "https://fonts.google.com/specimen/Outfit"
+    },
+    {
+      "nome": "Inter",
+      "css": "Inter",
+      "uso": "Corpo de texto no site oficial",
+      "pesos": "400, 500, 600",
+      "onde": "Google Fonts",
+      "link": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "familiaPrincipal": "Montserrat",
+  "fontesGoogle": [
+    {
+      "nome": "Outfit",
+      "pesos": [
+        400
+      ]
+    },
+    {
+      "nome": "Inter",
+      "pesos": [
+        400
+      ]
+    }
+  ],
+  "estilos": [
+    {
+      "papel": "Número de oferta",
+      "familia": "Montserrat",
+      "peso": "Black",
+      "wght": 900,
+      "italico": false,
+      "px": 200,
+      "entrelinha": 0.9
+    },
+    {
+      "papel": "Título 1",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 88,
+      "entrelinha": 0.98
+    },
+    {
+      "papel": "Título 2",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 64,
+      "entrelinha": 1.05
+    },
+    {
+      "papel": "Subtítulo",
+      "familia": "Montserrat",
+      "peso": "SemiBold",
+      "wght": 600,
+      "italico": false,
+      "px": 40,
+      "entrelinha": 1.15
+    },
+    {
+      "papel": "Selo e pílula",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 32,
+      "entrelinha": 1
+    },
+    {
+      "papel": "CTA",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 30,
+      "entrelinha": 1
+    },
+    {
+      "papel": "Corpo",
+      "familia": "Montserrat",
+      "peso": "Regular",
+      "wght": 400,
+      "italico": false,
+      "px": 28,
+      "entrelinha": 1.25
+    },
+    {
+      "papel": "Apoio de preço",
+      "familia": "Montserrat",
+      "peso": "Medium",
+      "wght": 500,
+      "italico": false,
+      "px": 24,
+      "entrelinha": 1.2
+    },
+    {
+      "papel": "Legal",
+      "familia": "Montserrat",
+      "peso": "Regular",
+      "wght": 400,
+      "italico": false,
+      "px": 18,
+      "entrelinha": 1.25
+    }
+  ],
+  "layouts": [
+    {
+      "codigo": "LDN1",
+      "estrutura": "Hero Streaming (fundo da campanha + logo oficial + título curto + CTA)",
+      "quando": "ADS de Combos",
+      "src": "/clientes/lidernet/img/lidernet-ads-feed-2.webp"
+    },
+    {
+      "codigo": "LDN2",
+      "estrutura": "Quebra de padrão monocromática (P&B, só verde ou só azul)",
+      "quando": "ADS de atenção no feed",
+      "src": "/clientes/lidernet/img/lidernet-ads-feed-3.webp"
+    },
+    {
+      "codigo": "LDN3",
+      "estrutura": "Grade institucional azul e verde Lidernet com foco em benefício",
+      "quando": "Feed orgânico",
+      "src": "/clientes/lidernet/img/lidernet-12-2026-feed-12-01.webp"
+    },
+    {
+      "codigo": "LDN4",
+      "estrutura": "Combo temático com destaque para app parceiro",
+      "quando": "Feed orgânico",
+      "src": "/clientes/lidernet/img/lidernet-12-2026-feed-12-03.webp"
+    }
+  ],
+  "arquivos": [
+    {
+      "titulo": "Todos os logos",
+      "descricao": "SVGs oficiais em um ZIP",
+      "href": "/clientes/lidernet/arquivos/lidernet-logos.zip",
+      "tamanho": "16 KB",
+      "ext": "zip"
+    },
+    {
+      "titulo": "Amostras do VectorCraft",
+      "descricao": "Grupo LDN / Cores e degradês",
+      "href": "/clientes/lidernet/arquivos/lidernet-cores.vcswatches",
+      "tamanho": "20 KB",
+      "ext": "vcswatches"
+    },
+    {
+      "titulo": "Símbolos do VectorCraft",
+      "descricao": "Logos, ícones, pill, CTA e card de combo",
+      "href": "/clientes/lidernet/arquivos/lidernet-simbolos.vectorcraft",
+      "tamanho": "780 KB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Brand kit editável",
+      "descricao": "Arquivo completo no VectorCraft",
+      "href": "/clientes/lidernet/arquivos/lidernet-brand-kit.vectorcraft",
+      "tamanho": "9,9 MB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Board em PDF",
+      "descricao": "Apresentação de 12 pranchas do Brand Kit",
+      "href": "/clientes/lidernet/arquivos/lidernet-brand-kit.pdf",
+      "tamanho": "9,6 MB",
+      "ext": "pdf"
+    }
+  ],
+  "elementos": [
+    {
+      "legenda": "Componentes reutilizáveis: Pill destaque, Botão CTA, Card Combo e rodapé padrão",
+      "src": "/clientes/lidernet/img/elementos.webp"
+    },
+    {
+      "legenda": "Exemplo de composição 1080x1080 montado com os símbolos e estilos da marca",
+      "src": "/clientes/lidernet/img/exemplo-1080.webp"
+    }
+  ],
+  "planos": [],
+  "imagens": [
+    {
+      "legenda": "ADS Black Lidernet (1080x1080)",
+      "src": "/clientes/lidernet/img/black-lidernet-feed.webp"
+    },
+    {
+      "legenda": "Feed Orgânico Dezembro 2026",
+      "src": "/clientes/lidernet/img/lidernet-12-2026-feed-12-17.webp"
+    },
+    {
+      "legenda": "Feed Orgânico Natal Verde e Azul",
+      "src": "/clientes/lidernet/img/lidernet-12-2026-feed-12-25.webp"
+    }
+  ],
+  "links": [],
+  "gosta": "",
+  "naoGosta": "",
+  "licoes": [],
+  "html": {
+    "regras": "",
+    "essencia": "<p>Provedor regional no Mato Grosso desde dezembro de 2017 (~3.100 assinantes), atendendo Sinop, Colíder, Nova Canaã do Norte, Nova Santa Helena, Nova Guarita, Itaúba e região. Diferenciais: suporte técnico local, atendimento humanizado e instalação rápida.</p>\n",
+    "publico": "<p>Público B2C classe C do interior do Mato Grosso. Prefere comunicação simples, direta, sem jargões técnicos e focada nos benefícios práticos dos combos.</p>\n",
+    "voz": "<ul>\n<li>Mote dos combos: &quot;Conecte-se com mais velocidade, estabilidade e entretenimento!&quot;</li>\n<li>Mote do Combo Saúde: &quot;Mais cuidado para sua família com a qualidade Lidernet.&quot;</li>\n<li>Rodapé padrão: internet 100% fibra óptica · mais velocidade e estabilidade · suporte local e especializado.</li>\n<li>Evitar a palavra &quot;internet&quot; nas peças.</li>\n</ul>\n",
+    "logo": "<p>O logotipo oficial combina o ícone em azul (#004296) e verde (#00B323) com a marca LIDERNET e assinatura INTERNET FIBRA ÓPTICA. Usar versão positiva em fundos claros, negativa em fundos escuros e monocromática branca sobre fundos da marca.</p>\n",
+    "cores": "",
+    "tipografia": "<p>Família principal no VectorCraft: <strong>Montserrat</strong> (pesos Thin a Black). No site oficial: <strong>Outfit</strong> (títulos) e <strong>Inter</strong> (corpo). Em PSDs anteriores constam <strong>Gilmer</strong> e <strong>Carbona</strong> (verificar arquivos com o time).</p>\n",
+    "elementos": "<p>Componentes-assinatura: Pill de destaque de combo, Botão CTA verde (#66CC00), Card de Combo com barra superior verde e assinatura limpa da Lidernet.</p>\n",
+    "imagem": "<p>Preferência por pessoas reais, sensação de assistir e gráficos limpos. Proibido usar capa de série, foto de ator ou cena de novela/filme. Nos ADS de Combos Streaming 12/2026, não repetir família no sofá de costas nem linha de 4 ícones.</p>\n",
+    "layouts": "",
+    "ofertas": "<ul>\n<li><strong>Combo Start Promocional:</strong> 400 Mega + SKY+ Light + PlayKids (R$ 119,90 ou R$ 115,00 em dia).</li>\n<li><strong>Combo Família:</strong> 600 Mega + Globoplay (R$ 139,90 ou R$ 135,00 em dia).</li>\n<li><strong>Combo Top:</strong> 700 Mega + Apple TV+ (R$ 149,90 ou R$ 145,00 em dia, indicado para home office).</li>\n<li><strong>Taxa de mudança de endereço:</strong> R$ 200,00 com desconto de R$ 80,00 na fidelidade (R$ 120,00). Preço e disponibilidade vigentes na Central de Clientes.</li>\n</ul>\n",
+    "svas": "<ul>\n<li><strong>Globoplay</strong> (Combo Família)</li>\n<li><strong>Apple TV+</strong> (Combo Top)</li>\n<li><strong>SKY+ Light e PlayKids</strong> (Combo Start Promocional)</li>\n<li><strong>DocWay Telemedicina</strong> (Combo Saúde Lidernet)</li>\n</ul>\n"
+  }
+}

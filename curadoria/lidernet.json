@@ -1,0 +1,123 @@
+{
+  "faca": [
+    "Verde (#00B323) e azul (#004296) da paleta Lidernet (sem confundir o azul com o da Velox)",
+    "Comunicação simples e direta para o público classe C do interior do Mato Grosso",
+    "Sempre citar o combo pelo nome (Start Promocional, Família, Top, Saúde)",
+    "Destacar benefícios reais (novelas, séries, 4K, instalação grátis, suporte local)",
+    "Assinatura Lidernet limpa no topo ou rodapé, sem competir com streamings parceiros"
+  ],
+  "evite": [
+    "Usar a palavra 'internet' nas peças",
+    "Divulgar velocidade solta ou preço sem autorização do cliente",
+    "Falar que consulta SPC/Serasa ou divulgar Indique e Ganhe",
+    "Usar amarelo ou vermelho nas peças padrão (salvo exceção autorizada)",
+    "Capa de série, foto de ator, cena de novela/filme ou travessão (hifen longo ou meia-risca)"
+  ],
+  "logos": [
+    {
+      "titulo": "Positivo",
+      "quando": "Fundo claro ou branco",
+      "fundo": "#F0F4F8",
+      "arquivo": "marca/logotipo/svg/Lidernet-Logotipo-Positivo.svg"
+    },
+    {
+      "titulo": "Negativo",
+      "quando": "Fundo escuro",
+      "fundo": "#002A6B",
+      "arquivo": "marca/logotipo/svg/Lidernet-Logotipo-Negativo.svg"
+    },
+    {
+      "titulo": "Monocromático Branco",
+      "quando": "Fundo azul da marca ou foto colorida",
+      "fundo": "#004296",
+      "arquivo": "marca/logotipo/svg/Lidernet-Logotipo-Monocromatico-Branco.svg"
+    },
+    {
+      "titulo": "Monocromático Preto",
+      "quando": "Peças em preto e branco",
+      "fundo": "#FFFFFF",
+      "arquivo": "marca/logotipo/svg/Lidernet-Logotipo-Monocromatico-Preto.svg"
+    },
+    {
+      "titulo": "Ícone Positivo",
+      "quando": "Aplicações reduzidas e avatares",
+      "fundo": "#F0F4F8",
+      "arquivo": "marca/logotipo/svg/Lidernet-Icone-Positivo.svg"
+    },
+    {
+      "titulo": "Ícone Monocromático Branco",
+      "quando": "Selos e fundos escuros",
+      "fundo": "#004296",
+      "arquivo": "marca/logotipo/svg/Lidernet-Icone-Monocromatico-Branco.svg"
+    }
+  ],
+  "capa": {
+    "gradiente": "degrade-azul",
+    "logo": "marca/logotipo/svg/Lidernet-Logotipo-Negativo.svg"
+  },
+  "elementos": [
+    {
+      "origem": "curadoria/lidernet/elementos.png",
+      "legenda": "Componentes reutilizáveis: Pill destaque, Botão CTA, Card Combo e rodapé padrão"
+    },
+    {
+      "origem": "curadoria/lidernet/exemplo-1080.png",
+      "legenda": "Exemplo de composição 1080x1080 montado com os símbolos e estilos da marca"
+    }
+  ],
+  "layouts": {
+    "LDN1": "marca/referencias/ads/lidernet-ads-feed-2.png",
+    "LDN2": "marca/referencias/ads/lidernet-ads-feed-3.png",
+    "LDN3": "marca/referencias/feed/lidernet-12-2026-feed-12-01.png",
+    "LDN4": "marca/referencias/feed/lidernet-12-2026-feed-12-03.png"
+  },
+  "imagens": [
+    {
+      "origem": "marca/referencias/ads/black-lidernet-feed.png",
+      "legenda": "ADS Black Lidernet (1080x1080)"
+    },
+    {
+      "origem": "marca/referencias/feed/lidernet-12-2026-feed-12-17.png",
+      "legenda": "Feed Orgânico Dezembro 2026"
+    },
+    {
+      "origem": "marca/referencias/feed/lidernet-12-2026-feed-12-25.png",
+      "legenda": "Feed Orgânico Natal Verde e Azul"
+    }
+  ],
+  "arquivos": [
+    {
+      "titulo": "Amostras do VectorCraft",
+      "descricao": "Grupo LDN / Cores e degradês",
+      "origem": "marca/brand-kit/vectorcraft/bibliotecas/lidernet-cores.vcswatches"
+    },
+    {
+      "titulo": "Símbolos do VectorCraft",
+      "descricao": "Logos, ícones, pill, CTA e card de combo",
+      "origem": "marca/brand-kit/vectorcraft/bibliotecas/lidernet-simbolos.vectorcraft"
+    },
+    {
+      "titulo": "Brand kit editável",
+      "descricao": "Arquivo completo no VectorCraft",
+      "origem": "marca/brand-kit/vectorcraft/lidernet-brand-kit.vectorcraft"
+    },
+    {
+      "titulo": "Board em PDF",
+      "descricao": "Apresentação de 12 pranchas do Brand Kit",
+      "origem": "marca/brand-kit/apresentacao/lidernet-brand-kit.pdf"
+    }
+  ],
+  "secoes": {
+    "1": "Provedor regional no Mato Grosso desde dezembro de 2017 (~3.100 assinantes), atendendo Sinop, Colíder, Nova Canaã do Norte, Nova Santa Helena, Nova Guarita, Itaúba e região. Diferenciais: suporte técnico local, atendimento humanizado e instalação rápida.",
+    "2": "Público B2C classe C do interior do Mato Grosso. Prefere comunicação simples, direta, sem jargões técnicos e focada nos benefícios práticos dos combos.",
+    "3": "- Mote dos combos: \"Conecte-se com mais velocidade, estabilidade e entretenimento!\"\n- Mote do Combo Saúde: \"Mais cuidado para sua família com a qualidade Lidernet.\"\n- Rodapé padrão: internet 100% fibra óptica · mais velocidade e estabilidade · suporte local e especializado.\n- Evitar a palavra \"internet\" nas peças.",
+    "4": "O logotipo oficial combina o ícone em azul (#004296) e verde (#00B323) com a marca LIDERNET e assinatura INTERNET FIBRA ÓPTICA. Usar versão positiva em fundos claros, negativa em fundos escuros e monocromática branca sobre fundos da marca.",
+    "5": "| Cor | Hex | Papel | Proporção |\n|---|---|---|---|\n| azul-lidernet | #004296 | Cor principal do logotipo e identidade | 40% |\n| verde-lidernet | #00B323 | Cor secundária do logotipo e destaques | 20% |\n| azul-site | #003B95 | Azul de aplicação e fundos | 15% |\n| azul-escuro | #002A6B | Fundos escuros e degradês | 10% |\n| verde-site | #66CC00 | Verde vibrante de CTA | 5% |\n| fundo-claro | #F0F4F8 | Fundo neutro claro | 5% |\n| neutro-escuro | #1A1A1A | Texto sobre fundo claro | 3% |\n| branco | #FFFFFF | Textos sobre escuro e negativa | 2% |",
+    "6": "Família principal no VectorCraft: **Montserrat** (pesos Thin a Black). No site oficial: **Outfit** (títulos) e **Inter** (corpo). Em PSDs anteriores constam **Gilmer** e **Carbona** (verificar arquivos com o time).",
+    "7": "Componentes-assinatura: Pill de destaque de combo, Botão CTA verde (#66CC00), Card de Combo com barra superior verde e assinatura limpa da Lidernet.",
+    "8": "Preferência por pessoas reais, sensação de assistir e gráficos limpos. Proibido usar capa de série, foto de ator ou cena de novela/filme. Nos ADS de Combos Streaming 12/2026, não repetir família no sofá de costas nem linha de 4 ícones.",
+    "9": "| Código | Estrutura | Uso |\n|---|---|---|\n| LDN1 | Hero Streaming (fundo da campanha + logo oficial + título curto + CTA) | ADS de Combos |\n| LDN2 | Quebra de padrão monocromática (P&B, só verde ou só azul) | ADS de atenção no feed |\n| LDN3 | Grade institucional azul e verde Lidernet com foco em benefício | Feed orgânico |\n| LDN4 | Combo temático com destaque para app parceiro | Feed orgânico |",
+    "10": "- **Combo Start Promocional:** 400 Mega + SKY+ Light + PlayKids (R$ 119,90 ou R$ 115,00 em dia).\n- **Combo Família:** 600 Mega + Globoplay (R$ 139,90 ou R$ 135,00 em dia).\n- **Combo Top:** 700 Mega + Apple TV+ (R$ 149,90 ou R$ 145,00 em dia, indicado para home office).\n- **Taxa de mudança de endereço:** R$ 200,00 com desconto de R$ 80,00 na fidelidade (R$ 120,00). Preço e disponibilidade vigentes na Central de Clientes.",
+    "11": "- **Globoplay** (Combo Família)\n- **Apple TV+** (Combo Top)\n- **SKY+ Light e PlayKids** (Combo Start Promocional)\n- **DocWay Telemedicina** (Combo Saúde Lidernet)"
+  }
+}
