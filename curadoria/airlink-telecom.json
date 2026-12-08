@@ -1,0 +1,97 @@
+{
+  "faca": [
+    "Verde como cor dominante da marca (#1E5A04, #2F7A03, #56B906 e #BFF13F)",
+    "Logotipo oficial preservado sem alterações: positivo sobre fundo claro, negativo sobre fundo escuro",
+    "Montserrat como família padrão (Bold/ExtraBold em títulos e números; Regular/Medium/SemiBold em apoio e legal)",
+    "Faixas curvas verdes, arcos finos nos cantos e pílulas de CTA com alto contraste",
+    "Hierarquia de oferta com Mega dominante e preço compacto (R$ + reais grandes + centavos sobrescritos + /mês)"
+  ],
+  "evite": [
+    "Recolorir ou distorcer o logotipo; o lettering AIRLINK é personalizado e não deve ser recomposto com fonte comum",
+    "Publicar preço ou condição comercial sem confirmação vigente na Central de Clientes",
+    "Afirmar cobertura universal (a cobertura em Nova Iguaçu/RJ é parcial por rua)",
+    "Usar travessão (— ou –) nas copies",
+    "Usar rosa sazonal como cor-base da marca"
+  ],
+  "logos": [
+    {
+      "titulo": "Positivo vertical",
+      "quando": "Fundo claro em peças centrais e capas",
+      "fundo": "#FFFFFF",
+      "arquivo": "marca/logotipo/SVG/artilink-logotipo-estilizado-positivo-vertical.svg"
+    },
+    {
+      "titulo": "Positivo horizontal",
+      "quando": "Fundo claro em cabeçalhos, rodapés e assinaturas",
+      "fundo": "#FFFFFF",
+      "arquivo": "marca/logotipo/SVG/artilink-logotipo-estilizado-positivo-horizontal.svg"
+    },
+    {
+      "titulo": "Negativo vertical",
+      "quando": "Fundo escuro ou foto escura em peças centrais",
+      "fundo": "#0C1014",
+      "arquivo": "marca/logotipo/SVG/artilink-logotipo-estilizado-negativo-vertical.svg"
+    },
+    {
+      "titulo": "Negativo horizontal",
+      "quando": "Fundo escuro em cabeçalhos, rodapés e assinaturas",
+      "fundo": "#0C1014",
+      "arquivo": "marca/logotipo/SVG/artilink-logotipo-estilizado-negativo-horizontal.svg"
+    }
+  ],
+  "capa": {
+    "gradiente": "verde-faixa-referencia",
+    "logo": "marca/logotipo/SVG/artilink-logotipo-estilizado-negativo-vertical.svg"
+  },
+  "elementos": [
+    {
+      "origem": "regras-ia/jobs/2026/12-dezembro/brand-kit/producao/qa-vectorcraft/board-06.png",
+      "legenda": "Elementos isolados com transparência: Wi-Fi, roteador genérico, pin de cobertura, feixe de fibra, faixas curvas e efeitos de luz"
+    },
+    {
+      "origem": "regras-ia/jobs/2026/12-dezembro/brand-kit/producao/qa-vectorcraft/board-05.png",
+      "legenda": "6 fundos 4:5 (3 claros e 3 escuros) sem texto e sem logo"
+    }
+  ],
+  "planos": [
+    {
+      "origem": "regras-ia/jobs/2026/12-dezembro/brand-kit/producao/qa-vectorcraft/board-08.png",
+      "legenda": "Modelos editáveis de planos e preços: horizontal e vertical, positivo e negativo"
+    }
+  ],
+  "layouts": {
+    "AL1": "marca/referencias/carrossel/artlink-carrossel-v1-sl1.jpg",
+    "AL2": "marca/referencias/carrossel/artlink-carrossel-v2-sl5.jpg",
+    "AL3": "marca/referencias/carrossel/artlink-carrossel-v3-sl1.jpg",
+    "AL4": "marca/referencias/feed/artlink-feed-10.jpg",
+    "AL5": "marca/referencias/feed/artlink-feed-14.jpg",
+    "AL6": "marca/referencias/feed/artlink-feed-15.jpg"
+  },
+  "arquivos": [
+    {
+      "titulo": "Amostras do VectorCraft",
+      "descricao": "Paleta de cores globais da Airlink Internet",
+      "origem": "marca/brand-kit/vectorcraft/bibliotecas/airlink-telecom-colors.vcswatches"
+    },
+    {
+      "titulo": "Símbolos do VectorCraft",
+      "descricao": "Componentes editáveis de planos (horizontal e vertical, positivo e negativo)",
+      "origem": "marca/brand-kit/vectorcraft/bibliotecas/airlink-telecom-components.vectorcraft"
+    },
+    {
+      "titulo": "Brand kit editável",
+      "descricao": "Arquivo completo no VectorCraft (11 pranchetas 1920x1080)",
+      "origem": "marca/brand-kit/vectorcraft/airlink-telecom-brand-kit.vectorcraft"
+    },
+    {
+      "titulo": "Board completo em PDF",
+      "descricao": "Apresentação das 11 pranchetas do brand kit",
+      "origem": "marca/brand-kit/apresentacao/airlink-brand-kit.pdf"
+    },
+    {
+      "titulo": "Logotipos mestre (.ai)",
+      "descricao": "Arquivo vetorial original com todas as variantes",
+      "origem": "marca/logotipo/artlink-logotipos.ai"
+    }
+  ]
+}

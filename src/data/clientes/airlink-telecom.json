@@ -1,0 +1,376 @@
+{
+  "slug": "airlink-telecom",
+  "nome": "Airlink Internet",
+  "sigla": "AL",
+  "status": "provisório",
+  "atualizado": "2026-12-08",
+  "fundo": "linear-gradient(90deg, #1E5A04 0%, #56B906 100%)",
+  "capa": {
+    "logo": "/clientes/airlink-telecom/logo/artilink-logotipo-estilizado-negativo-vertical.svg",
+    "slogan": null
+  },
+  "faca": [
+    "Verde como cor dominante da marca (#1E5A04, #2F7A03, #56B906 e #BFF13F)",
+    "Logotipo oficial preservado sem alterações: positivo sobre fundo claro, negativo sobre fundo escuro",
+    "Montserrat como família padrão (Bold/ExtraBold em títulos e números; Regular/Medium/SemiBold em apoio e legal)",
+    "Faixas curvas verdes, arcos finos nos cantos e pílulas de CTA com alto contraste",
+    "Hierarquia de oferta com Mega dominante e preço compacto (R$ + reais grandes + centavos sobrescritos + /mês)"
+  ],
+  "evite": [
+    "Recolorir ou distorcer o logotipo; o lettering AIRLINK é personalizado e não deve ser recomposto com fonte comum",
+    "Publicar preço ou condição comercial sem confirmação vigente na Central de Clientes",
+    "Afirmar cobertura universal (a cobertura em Nova Iguaçu/RJ é parcial por rua)",
+    "Usar travessão (— ou –) nas copies",
+    "Usar rosa sazonal como cor-base da marca"
+  ],
+  "logos": [
+    {
+      "titulo": "Positivo vertical",
+      "quando": "Fundo claro em peças centrais e capas",
+      "fundo": "#FFFFFF",
+      "src": "/clientes/airlink-telecom/logo/artilink-logotipo-estilizado-positivo-vertical.svg"
+    },
+    {
+      "titulo": "Positivo horizontal",
+      "quando": "Fundo claro em cabeçalhos, rodapés e assinaturas",
+      "fundo": "#FFFFFF",
+      "src": "/clientes/airlink-telecom/logo/artilink-logotipo-estilizado-positivo-horizontal.svg"
+    },
+    {
+      "titulo": "Negativo vertical",
+      "quando": "Fundo escuro ou foto escura em peças centrais",
+      "fundo": "#0C1014",
+      "src": "/clientes/airlink-telecom/logo/artilink-logotipo-estilizado-negativo-vertical.svg"
+    },
+    {
+      "titulo": "Negativo horizontal",
+      "quando": "Fundo escuro em cabeçalhos, rodapés e assinaturas",
+      "fundo": "#0C1014",
+      "src": "/clientes/airlink-telecom/logo/artilink-logotipo-estilizado-negativo-horizontal.svg"
+    }
+  ],
+  "cores": [
+    {
+      "nome": "Verde profundo",
+      "hex": "#1E5A04",
+      "rgb": "30 90 4",
+      "papel": "contraste e lettering observado; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Verde principal",
+      "hex": "#2F7A03",
+      "rgb": "47 122 3",
+      "papel": "faixas e CTAs; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Verde luminoso",
+      "hex": "#56B906",
+      "rgb": "86 185 6",
+      "papel": "realces; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Lima",
+      "hex": "#BFF13F",
+      "rgb": "191 241 63",
+      "papel": "luz e ênfase; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Sálvia clara",
+      "hex": "#E3EFCF",
+      "rgb": "227 239 207",
+      "papel": "superfície clara; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Branco suave",
+      "hex": "#FDFDFD",
+      "rgb": "253 253 253",
+      "papel": "fundo claro; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Grafite",
+      "hex": "#1F1F1E",
+      "rgb": "31 31 30",
+      "papel": "texto e contraste; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    },
+    {
+      "nome": "Noite",
+      "hex": "#0C1014",
+      "rgb": "12 16 20",
+      "papel": "fundo escuro; aproximado",
+      "proporcao": "",
+      "pct": 0,
+      "cmyk": null,
+      "pantone": null
+    }
+  ],
+  "gradientes": [
+    {
+      "nome": "verde-faixa-referencia",
+      "css": "linear-gradient(90deg, #1E5A04 0%, #56B906 100%)",
+      "direcao": "verde-profundo para verde-luminoso"
+    },
+    {
+      "nome": "verde-luz-referencia",
+      "css": "linear-gradient(90deg, #2F7A03 0%, #BFF13F 100%)",
+      "direcao": "verde-principal para lima"
+    }
+  ],
+  "contraste": {
+    "ok": [
+      {
+        "texto": "grafite sobre branco suave (16.22:1)",
+        "razao": null,
+        "fg": "#1F1F1E",
+        "bg": "#FDFDFD"
+      },
+      {
+        "texto": "branco sobre verde profundo (8.34:1)",
+        "razao": null,
+        "bg": "#1E5A04"
+      },
+      {
+        "texto": "branco sobre verde principal (5.38:1)",
+        "razao": null,
+        "bg": "#2F7A03"
+      },
+      {
+        "texto": "grafite sobre lima (12.47:1)",
+        "razao": null,
+        "fg": "#1F1F1E",
+        "bg": "#BFF13F"
+      },
+      {
+        "texto": "branco sobre noite (19.09:1)",
+        "razao": null,
+        "bg": "#0C1014"
+      }
+    ],
+    "nao": [
+      {
+        "texto": "lima sobre branco suave para texto pequeno",
+        "razao": null,
+        "fg": "#BFF13F",
+        "bg": "#FDFDFD"
+      },
+      {
+        "texto": "verde-luminoso sobre branco suave para texto pequeno",
+        "razao": null,
+        "fg": "#56B906",
+        "bg": "#FDFDFD"
+      }
+    ]
+  },
+  "familias": [
+    {
+      "nome": "Montserrat",
+      "css": "Montserrat",
+      "uso": "títulos e números de oferta",
+      "pesos": "Bold, ExtraBold",
+      "onde": "Windows\\Fonts",
+      "link": null,
+      "disponivel": false
+    },
+    {
+      "nome": "Montserrat",
+      "css": "Montserrat",
+      "uso": "corpo, apoio e legal",
+      "pesos": "Regular, Medium, SemiBold",
+      "onde": "Windows\\Fonts",
+      "link": null,
+      "disponivel": false
+    }
+  ],
+  "familiaPrincipal": "Montserrat",
+  "fontesGoogle": [],
+  "estilos": [
+    {
+      "papel": "Número de oferta",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 240,
+      "entrelinha": 0.85
+    },
+    {
+      "papel": "Título 1",
+      "familia": "Montserrat",
+      "peso": "ExtraBold",
+      "wght": 800,
+      "italico": false,
+      "px": 96,
+      "entrelinha": 0.95
+    },
+    {
+      "papel": "Título 2",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 72,
+      "entrelinha": 1
+    },
+    {
+      "papel": "Subtítulo",
+      "familia": "Montserrat",
+      "peso": "SemiBold",
+      "wght": 600,
+      "italico": false,
+      "px": 44,
+      "entrelinha": 1.1
+    },
+    {
+      "papel": "Selo e pílula",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 36,
+      "entrelinha": 1
+    },
+    {
+      "papel": "CTA",
+      "familia": "Montserrat",
+      "peso": "Bold",
+      "wght": 700,
+      "italico": false,
+      "px": 32,
+      "entrelinha": 1
+    },
+    {
+      "papel": "Corpo",
+      "familia": "Montserrat",
+      "peso": "Regular",
+      "wght": 400,
+      "italico": false,
+      "px": 30,
+      "entrelinha": 1.3
+    },
+    {
+      "papel": "Apoio de preço",
+      "familia": "Montserrat",
+      "peso": "Medium",
+      "wght": 500,
+      "italico": false,
+      "px": 26,
+      "entrelinha": 1.15
+    },
+    {
+      "papel": "Legal",
+      "familia": "Montserrat",
+      "peso": "Regular",
+      "wght": 400,
+      "italico": false,
+      "px": 22,
+      "entrelinha": 1.3
+    }
+  ],
+  "layouts": [],
+  "arquivos": [
+    {
+      "titulo": "Todos os logos",
+      "descricao": "SVGs oficiais em um ZIP",
+      "href": "/clientes/airlink-telecom/arquivos/airlink-telecom-logos.zip",
+      "tamanho": "14 KB",
+      "ext": "zip"
+    },
+    {
+      "titulo": "Amostras do VectorCraft",
+      "descricao": "Paleta de cores globais da Airlink Internet",
+      "href": "/clientes/airlink-telecom/arquivos/airlink-telecom-colors.vcswatches",
+      "tamanho": "20 KB",
+      "ext": "vcswatches"
+    },
+    {
+      "titulo": "Símbolos do VectorCraft",
+      "descricao": "Componentes editáveis de planos (horizontal e vertical, positivo e negativo)",
+      "href": "/clientes/airlink-telecom/arquivos/airlink-telecom-components.vectorcraft",
+      "tamanho": "220 KB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Brand kit editável",
+      "descricao": "Arquivo completo no VectorCraft (11 pranchetas 1920x1080)",
+      "href": "/clientes/airlink-telecom/arquivos/airlink-telecom-brand-kit.vectorcraft",
+      "tamanho": "25,4 MB",
+      "ext": "vectorcraft"
+    },
+    {
+      "titulo": "Board completo em PDF",
+      "descricao": "Apresentação das 11 pranchetas do brand kit",
+      "href": "/clientes/airlink-telecom/arquivos/airlink-brand-kit.pdf",
+      "tamanho": "12,4 MB",
+      "ext": "pdf"
+    },
+    {
+      "titulo": "Logotipos mestre (.ai)",
+      "descricao": "Arquivo vetorial original com todas as variantes",
+      "href": "/clientes/airlink-telecom/arquivos/artlink-logotipos.ai",
+      "tamanho": "1,1 MB",
+      "ext": "ai"
+    }
+  ],
+  "elementos": [
+    {
+      "legenda": "Elementos isolados com transparência: Wi-Fi, roteador genérico, pin de cobertura, feixe de fibra, faixas curvas e efeitos de luz",
+      "src": "/clientes/airlink-telecom/img/board-06.webp"
+    },
+    {
+      "legenda": "6 fundos 4:5 (3 claros e 3 escuros) sem texto e sem logo",
+      "src": "/clientes/airlink-telecom/img/board-05.webp"
+    }
+  ],
+  "planos": [
+    {
+      "legenda": "Modelos editáveis de planos e preços: horizontal e vertical, positivo e negativo",
+      "src": "/clientes/airlink-telecom/img/board-08.webp"
+    }
+  ],
+  "imagens": [],
+  "links": [],
+  "gosta": "",
+  "naoGosta": "",
+  "licoes": [],
+  "html": {
+    "regras": "",
+    "essencia": "<ul>\n<li><strong>O que fazemos:</strong> provedor de internet residencial, com cobertura dependente da rua e região.</li>\n<li><strong>Praça:</strong> Nova Iguaçu/RJ, com áreas de cobertura registradas na ficha e confirmação por endereço.</li>\n<li><strong>Promessa oficial:</strong> <span class=\"ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium whitespace-nowrap text-amber-800\">a definir</span>.</li>\n<li><strong>Diferencial comprovado:</strong> <span class=\"ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-medium whitespace-nowrap text-amber-800\">a definir</span>.</li>\n<li><strong>Personalidade sugerida:</strong> próxima, clara, tecnológica.</li>\n</ul>\n",
+    "publico": "<ul>\n<li><strong>Quem compra:</strong> moradores das áreas atendidas que buscam internet para casa.</li>\n<li><strong>Cobertura:</strong> validar por endereço; não sugerir disponibilidade universal.</li>\n<li><strong>Necessidades e objeções:</strong> [a completar com pesquisa ou validação do atendimento].</li>\n</ul>\n",
+    "voz": "<ul>\n<li><strong>Tom sugerido:</strong> direto, humano e local; destacar benefício concreto sem promessas absolutas.</li>\n<li><strong>Regras fixas:</strong> linguagem humana, frases curtas, nunca usar travessão. Especificações, preço, disponibilidade e condição só pela ficha vigente e brief da campanha.</li>\n<li><strong>Palavras a usar:</strong> conexão, cobertura e atendimento quando sustentados pela oferta.</li>\n<li><strong>Exemplos aprovados:</strong> ainda não identificados.</li>\n</ul>\n",
+    "logo": "<ul>\n<li><strong>Observado:</strong> globo escuro envolvido por faixas verdes, lettering inclinado AIRLINK e INTERNET espaçado abaixo.\nai`), nas versões <strong>positivo vertical</strong>, <strong>positivo horizontal</strong>, <strong>negativo vertical</strong> e <strong>negativo horizontal</strong>.</li>\n<li><strong>Cores observadas nos SVGs oficiais:</strong> verdes <code>#063B00</code>, <code>#1C6302</code>, <code>#2A7A02</code>, <code>#3A9501</code>, <code>#4A9F03</code>, <code>#A7F714</code>, <code>#D4FC87</code>; neutros <code>#040404</code>, <code>#0D0D0D</code>, <code>#282828</code>, <code>#545354</code>, <code>#908F91</code>, <code>#D4D3D5</code> (e branco no negativo).</li>\n<li><strong>Regra:</strong> preservar o lockup e usar positivo sobre fundos claros e negativo sobre fundos escuros. Não recolorir nem alterar proporções.</li>\n<li><strong>Área de proteção e tamanho mínimo:</strong> [a definir se houver manual futuro].</li>\n</ul>\n",
+    "cores": "<p>Os HEX amostrados de raster são ``, não cores oficiais. Verde é a única família confirmada pela Central.</p>\n<ul>\n<li>Gradientes observados em faixas verdes são aproximados; a direção e as paradas oficiais dependem do logo original.</li>\n<li>Rosa sazonal não compõe a paleta-base.</li>\n<li><strong>Combinações de alto contraste para uso provisório:</strong> grafite/branco, branco/verde profundo, branco/verde principal, grafite/lima e branco/noite.</li>\n<li>Validar contraste de cada combinação no tamanho real de texto antes de publicar.</li>\n</ul>\n",
+    "tipografia": "<p>Tipografia <strong>Montserrat</strong> confirmada pelo usuário em 08/12/2026. O lettering <code>AIRLINK</code> do logotipo é personalizado e não deve ser recomposto com fonte comum.</p>\n",
+    "elementos": "<ul>\n<li>Fundos de campanha: seis PNGs 1080×1350, três claros e três escuros, sem texto/logo.</li>\n<li>Formas: arcos finos, faixas curvas, halos e ondas amplas.</li>\n<li>CTA: pílula verde com texto branco e seta ou ícone apropriado.</li>\n<li>Ícones raster com alfa: Wi-Fi, roteador genérico, pin de cobertura, feixe de fibra, faixas curvas e efeitos luminosos. Elementos foram gerados pelo gerador de imagens do ChatGPT e devem ser usados como ilustrações de apoio.</li>\n<li>O roteador não representa modelo, marca ou especificação comercial.</li>\n<li>Mascote: não identificado.</li>\n</ul>\n",
+    "imagem": "<ul>\n<li>Referências usam ambientes residenciais e luz natural quente, alternados com composições didáticas e objetos tecnológicos.</li>\n<li>Evitar que tons quentes de fotografia sejam registrados como cor da marca.</li>\n<li>Não inventar cliente, técnico, aparelho específico ou cobertura geográfica.</li>\n</ul>\n",
+    "layouts": "<ol>\n<li>Título amplo + objeto ou ícone de conectividade.</li>\n<li>Faixa verde de rodapé + área central limpa.</li>\n<li>Arcos leves e composição tipográfica minimalista.</li>\n<li>Foto residencial + painel de texto contrastante.</li>\n<li>Infográfico simples de casa/cobertura.</li>\n<li>Oferta com Mega em primeiro nível, preço em segundo, condição em apoio.</li>\n</ol>\n<p>Essas estruturas são inferidas das referências e ficam como biblioteca provisória.</p>\n",
+    "ofertas": "<p>Criar quatro modelos editáveis: horizontal positivo, horizontal negativo, vertical positivo e vertical negativo. Usar campos neutros <code>XX Mega</code> e <code>R$ XX,XX/mês</code> no board de demonstração, sem sugerir oferta vigente. Número de Mega domina; preço em segundo nível; recorrência e condições legíveis em terceiro nível. O campo de preço deve permanecer editável. A presença de preço em anúncios aguarda definição da reunião de 09/12/2026.</p>\n",
+    "svas": "<p>Usar nomes e logos somente conforme a ficha vigente e a campanha. Benefício, elegibilidade e inclusão de SVA devem ser confirmados no brief antes de publicar.</p>\n"
+  }
+}
